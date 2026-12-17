@@ -1,0 +1,30 @@
+:root{--paper:#f4efe3;--ink:#1d1a16;--red:#9b2a1d;--line:#b9ae98;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#1b1915;--ink:#e8e0cf;--red:#d6674f;--line:#4a4439;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 Georgia,"Times New Roman",serif}
+.leaflet-page{font-family:"Courier New",monospace}
+.nav{display:flex;gap:1rem;justify-content:center;padding:.6rem;border-bottom:1px solid var(--line);font-family:Arial,sans-serif;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+.nav a{color:var(--ink);text-decoration:none}.nav a:hover{color:var(--red)}
+.sheet{max-width:980px;margin:0 auto;padding:1.2rem 1rem 3rem}
+.mast{text-align:center;border-bottom:3px double var(--ink);margin-bottom:1rem}
+.mast h1{font-size:clamp(2.2rem,8vw,4.2rem);margin:.2rem 0;line-height:1}
+.issue,.organ,.motto{font-family:Arial,sans-serif;font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;margin:.2rem 0}
+.motto{color:var(--red)}
+.leaflet{border:2px dashed var(--ink);padding:.6rem}.leaflet h1{letter-spacing:.2em}
+.lead h2{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.1;margin:.4rem 0}
+.lede{font-size:1.15rem}
+.cols{columns:2 280px;column-gap:1.6rem;margin:1rem 0}
+article,.filler{break-inside:avoid;margin-bottom:1rem}
+h3{font-size:1.05rem;margin:.2rem 0 .4rem}h4{margin:.1rem 0;font:700 .75rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--red)}
+.rule{border-bottom:2px solid var(--ink);padding-bottom:.2rem;text-transform:uppercase;letter-spacing:.1em;font-size:.9rem}
+.box{border:1px solid var(--ink);padding:.7rem .9rem;margin:1rem 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th{font:700 .72rem Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-align:left;border-bottom:2px solid var(--ink);padding:.25rem}
+td{padding:.25rem;border-bottom:1px solid var(--line)}td:last-child,th:last-child{text-align:right}
+.figures td:nth-child(2){text-align:right}
+.spark{width:100%;height:46px;color:var(--red)}
+.note,.foot{font:.8rem Arial,sans-serif;opacity:.75;text-align:center;margin-top:1.5rem}
+.editorial p{font-style:italic;font-size:1.1rem}
+ul.list{list-style:none;padding:0}ul.list li{padding:.4rem 0;border-bottom:1px solid var(--line)}
+a{color:var(--red)}
