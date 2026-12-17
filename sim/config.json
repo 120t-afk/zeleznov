@@ -1,0 +1,61 @@
+{
+  "city": "Železnov",
+  "start_date": [1950, 10, 2],
+  "seed": 1950,
+  "brains_per_district": 20,
+  "plan_period_days": 30,
+  "unit_value": 0.033,
+  "districts": [
+    {"id": "steel",  "name": "The Steelworks", "resource": "steel", "population": 100000, "base_output": 100, "hunger_bias": -0.03},
+    {"id": "coal",   "name": "The Coal Basin", "resource": "coal", "population": 100000, "base_output": 100, "hunger_bias": 0.0},
+    {"id": "fields", "name": "The Collective Fields", "resource": "wheat", "population": 100000, "base_output": 100, "hunger_bias": 0.05},
+    {"id": "rail",   "name": "Rail Yard and Customs", "resource": "transit", "population": 100000, "base_output": 100, "hunger_bias": -0.02},
+    {"id": "univ",   "name": "University and Press Quarter", "resource": "ideas", "population": 100000, "base_output": 100, "hunger_bias": -0.04},
+    {"id": "market", "name": "Old Town Market", "resource": "services", "population": 100000, "base_output": 100, "hunger_bias": 0.02}
+  ],
+  "resources": {
+    "steel":    {"currency": "CZK", "base_rate": 25.0, "level": "industry"},
+    "coal":     {"currency": "PLN", "base_rate": 4.3,  "level": "industry"},
+    "wheat":    {"currency": "HUF", "base_rate": 400.0, "level": "agriculture"},
+    "transit":  {"currency": "NOK", "base_rate": 11.7, "level": "industry"},
+    "ideas":    {"currency": "USD", "base_rate": 1.08, "level": "education"},
+    "services": {"currency": "USD", "base_rate": 1.08, "level": "subsidies"}
+  },
+  "budget_lines": {
+    "healthcare":  {"need": 5.0,  "label": "Healthcare"},
+    "education":   {"need": 4.0,  "label": "Education"},
+    "industry":    {"need": 3.5,  "label": "Industry and mining"},
+    "agriculture": {"need": 2.5,  "label": "Agriculture"},
+    "subsidies":   {"need": 3.0,  "label": "Food and price subsidies"},
+    "security":    {"need": 2.5,  "label": "Security and police"},
+    "propaganda":  {"need": 1.2,  "label": "Press and propaganda"},
+    "defence":     {"need": 2.3,  "label": "Defence and border"}
+  },
+  "profiles": {
+    "hardliner":  {"label": "Hardliner",  "defiance": 0.0, "border": "restricted",
+                   "shift": {"security": 1.8, "propaganda": 1.7, "defence": 1.3, "healthcare": 0.8, "education": 0.8}},
+    "technocrat": {"label": "Technocrat", "defiance": 0.25, "border": "managed",
+                   "shift": {"industry": 1.3, "agriculture": 1.3, "propaganda": 0.9}},
+    "reformer":   {"label": "Reformer",   "defiance": 0.75, "border": "open",
+                   "shift": {"healthcare": 1.4, "education": 1.4, "subsidies": 1.2, "security": 0.6, "propaganda": 0.5}}
+  },
+  "border": {
+    "open":       {"exit": 1.0,  "entry": 1.0, "openness": 1.0},
+    "managed":    {"exit": 0.5,  "entry": 0.6, "openness": 0.6},
+    "restricted": {"exit": 0.15, "entry": 0.2, "openness": 0.25},
+    "closed":     {"exit": 0.02, "entry": 0.0, "openness": 0.0}
+  },
+  "lie_bias": {
+    "population": 0.09, "births": 0.10, "deaths": -0.25, "steel": 0.12, "coal": 0.16,
+    "grain": 0.40, "health": 0.60, "education": 0.50, "defence": -0.45, "budget": -0.22,
+    "arrivals": 0.30, "departures": -0.50
+  },
+  "death_rates": [0.004, 0.0035, 0.011, 0.062],
+  "age_band_years": [15, 25, 25, 15],
+  "neighbours": {
+    "karpatia": {"name": "Karpatia", "attitude": 0.3},
+    "dravia":   {"name": "Dravia", "attitude": 0.2},
+    "alpenland": {"name": "Alpenland", "attitude": 0.1},
+    "westmark": {"name": "Westmark", "attitude": -0.4}
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "events": {
+    "strike_start": {
+      "morning": [
+        {"h": "Short pause at {district}, production to resume", "b": "A brief and entirely orderly gathering of shift workers at {district} ended this morning after friendly talks with the management. Work continues in the spirit of the Plan."},
+        {"h": "Workers of {district} discuss the Plan", "b": "Comrades of {district} spent an extended meeting hour on the quarterly targets. The discussion was lively and instructive, and the machines will start again presently."}
+      ],
+      "evening": [
+        {"h": "Work stopped at {district}", "b": "Shifts at {district} downed tools today over thin pay packets and unkept promises. Nobody was hurt. Management called it a meeting; the workers called it a strike."},
+        {"h": "{district}: the gates are shut from the inside", "b": "Workers at {district} locked their own gates and ignored the foremen. Their demands are simple: pay that buys bread, and rest after double shifts."}
+      ]
+    },
+    "strike_end": {
+      "morning": [
+        {"h": "{district} returns to full output", "b": "After a minor misunderstanding was cleared up, {district} is again at full capacity. The Plan can only benefit."},
+        {"h": "Normal rhythm restored at {district}", "b": "The sirens sounded again at {district} this morning. Management thanks the workers for their discipline."}
+      ],
+      "evening": [
+        {"h": "Strike at {district} ends", "b": "Work resumed at {district} after promises were made. Whether they will be kept is a question workers asked quietly in the canteen."},
+        {"h": "Back to work at {district}, for now", "b": "The stoppage at {district} dissolved when the committee offered a bonus that nobody has yet seen on paper."}
+      ]
+    },
+    "mine_accident": {
+      "morning": [
+        {"h": "Technical incident in the Coal Basin, rescue completed", "b": "A minor roof fall was handled swiftly by the rescue brigade. Management expresses full confidence in the safety of the new equipment."},
+        {"h": "Coal Basin brigade praised for calm and courage", "b": "During a routine shift one gallery was closed for a short time. The brigade's conduct earned the gratitude of the Ministry. Output was not interrupted."}
+      ],
+      "evening": [
+        {"h": "{n} dead in the Coal Basin", "b": "A gallery collapsed in the Coal Basin and {n} miners did not come back up. The shift list was corrected before the evening bell. Timber props had been requested twice this season."},
+        {"h": "Another collapse underground: {n} lost", "b": "Rescuers dug through the night. {n} men are dead, and their families were told to wait at the gate until the report was ready."}
+      ]
+    },
+    "plan_result": {
+      "morning": [
+        {"h": "Plan fulfilled: {official_pct} percent!", "b": "The monthly Plan has been completed and exceeded at a rate of {official_pct} percent. The Committee congratulates every brigade and calls on all workers to match this next month."},
+        {"h": "Another month of victories: {official_pct} percent of the Plan", "b": "With a monthly result of {official_pct} percent, the city shows again that the Plan is the people's own work. New targets will be announced shortly."}
+      ],
+      "evening": [
+        {"h": "Plan result: {pct} percent, not {official_pct}", "b": "Measured output reached {pct} percent of the target this month. The figure printed in the press adds the stones, the damp and the wishes to the total."},
+        {"h": "The month in truth: {pct} percent", "b": "By our count the Plan stood at {pct} percent when the month closed. The press will say {official_pct}. The new target is higher."}
+      ]
+    },
+    "election": {
+      "morning": [
+        {"h": "Committee elects its First Secretary", "b": "The district delegations met under the banner of unity. The {winner} line was endorsed with {votes} percent, and the seat of leadership passes to {seat}."},
+        {"h": "Unanimity in the city committee", "b": "The monthly session closed with a firm and confident vote for the {winner} line, {votes} percent. The leadership will sit in {seat}."}
+      ],
+      "evening": [
+        {"h": "The vote was never unanimous", "b": "The new First Secretary, of the {winner} line, won {votes} percent and now governs from {seat}. Those who voted otherwise are not asked about it twice."},
+        {"h": "{seat} takes the chair", "b": "The {winner} line prevailed with {votes} percent. Every district knows who voted how; some are already adjusting their opinions."}
+      ]
+    },
+    "regime_change": {
+      "morning": [
+        {"h": "The city walks its chosen path", "b": "The leadership declares that Železnov continues on a firm and stable road. The Party sees no reason for concern."},
+        {"h": "Stability and confidence in Železnov", "b": "A new phase begins. Citizens are asked to read the coming editorials with care."}
+      ],
+      "evening": [
+        {"h": "The regime has changed its face: {label}", "b": "By our measure the city has moved from {old} to {label}. The newspapers will not use these words; people in the queues already do."},
+        {"h": "From {old} to {label}", "b": "Those who watch what the authorities do, rather than what they say, report a shift. The city is now best described as {label}."}
+      ]
+    },
+    "famine_warning": {
+      "morning": [
+        {"h": "Granaries full, bread plentiful", "b": "The grain stores are well supplied, say the authorities. Citizens are asked to ignore rumours of shortage."},
+        {"h": "No cause for alarm at the bakeries", "b": "Short queues at some bakeries are a matter of delivery schedules and not of any shortage."}
+      ],
+      "evening": [
+        {"h": "Grain reserve down to {days} days", "b": "The store count shows {days} days of grain left. Queues are lengthening at the bakeries and the ration is quietly getting lighter."},
+        {"h": "{days} days of bread", "b": "The city's reserves would last {days} days if nothing else went wrong. In the Collective Fields the sacks are already empty."}
+      ]
+    },
+    "epidemic_start": {
+      "morning": [
+        {"h": "Seasonal cold handled by our excellent clinics", "b": "A small number of seasonal illnesses were reported and treated. The Health Ministry thanks its devoted staff."},
+        {"h": "Clinics report: situation under control", "b": "Doctors and nurses are working with devotion. There is no epidemic, and none will be admitted."}
+      ],
+      "evening": [
+        {"h": "Fever spreads through the districts", "b": "Clinics have run short of beds and medicine. Doctors were told not to use the word epidemic. Among themselves they use it."},
+        {"h": "Sickness in the wards, silence in the press", "b": "Wards are full and corridors are used as rooms. Nurses say the number of the sick is double what the Ministry published."}
+      ]
+    },
+    "emigration_wave": {
+      "morning": [
+        {"h": "A few citizens travel abroad", "b": "A handful of people left the city this week for personal reasons. The Committee sees no reason to dwell on it."},
+        {"h": "Border traffic normal", "b": "Traffic at the frontier was routine. Those who wish to remain among friends will always find a place."}
+      ],
+      "evening": [
+        {"h": "{n} left in a single day", "b": "Station and border records suggest {n} people left the city today, most of them young and skilled. The press calls them travellers."},
+        {"h": "The young are leaving: {n} today", "b": "Whole families crossed or tried to cross today, {n} by our count. Teachers and engineers are among them."}
+      ]
+    },
+    "immigration_wave": {
+      "morning": [
+        {"h": "Newcomers choose Železnov", "b": "{n} new residents arrived today, drawn by the Plan, the bread and the free clinics. The housing office welcomes them."},
+        {"h": "A city that people choose", "b": "Visitors from across the frontier have decided to stay. The Committee considers this the best review of our policy."}
+      ],
+      "evening": [
+        {"h": "{n} arrivals, and no beds for them", "b": "{n} people arrived today looking for work and a roof. The housing office is open; the queue outside it is already long."},
+        {"h": "Newcomers fill the lodging houses", "b": "The city took in {n} people today. Some are welcome; others will be resented when the winter coal runs short."}
+      ]
+    },
+    "union_pressure": {
+      "morning": [
+        {"h": "Fraternal cooperation with the Union deepens", "b": "A delegation from the Union visited the city to discuss {what}. The meeting took place in a warm and comradely atmosphere."},
+        {"h": "Friendship that guards our peace", "b": "The Union has offered {what} in the spirit of friendship. Our leadership expressed its gratitude."}
+      ],
+      "evening": [
+        {"h": "The Union asks for {what}", "b": "Behind the toasts the Union's delegation made demands: {what}. The committee agreed to everything it could not refuse."},
+        {"h": "A visit with a list: {what}", "b": "The visitors from the Union brought gifts and a list. The list concerned {what}. The gifts were smaller."}
+      ]
+    },
+    "trade_deal": {
+      "morning": [
+        {"h": "New trade agreement with {neighbour}", "b": "A delegation from {neighbour} signed an agreement with our trade office, bringing new machinery and markets for our steel."},
+        {"h": "{neighbour} seeks our friendship", "b": "Representatives of {neighbour} praised our achievements and signed a protocol of cooperation."}
+      ],
+      "evening": [
+        {"h": "A deal with {neighbour}, and a frown from the Union", "b": "The agreement with {neighbour} gives the city room to breathe. It was signed quickly, before certain people could object."},
+        {"h": "Trade with {neighbour}: bread for steel", "b": "The terms with {neighbour} are better than the Union's. Officials say so privately and not at all in print."}
+      ]
+    },
+    "loan_offer": {
+      "morning": [
+        {"h": "{neighbour}'s offer politely examined", "b": "Representatives of {neighbour} proposed a credit to our city. The Committee studied the matter with great care."},
+        {"h": "Credit from {neighbour}?", "b": "A foreign credit was discussed in an atmosphere of vigilance. No commitment was made that would harm our sovereignty."}
+      ],
+      "evening": [
+        {"h": "A loan of {amount} million from {neighbour}", "b": "{neighbour} has lent the city {amount} million crowns. Conditions exist and have not been published. The Union has noticed."},
+        {"h": "Money from {neighbour}: {amount} million", "b": "The treasury accepted {amount} million crowns from {neighbour}. It will pay for bread now and for questions later."}
+      ]
+    },
+    "radio_campaign": {
+      "morning": [
+        {"h": "Hostile broadcasts from {neighbour}", "b": "A foreign radio station continues to slander our achievements. Listening is unwise, and the signal is jammed."},
+        {"h": "The voice of the warmongers", "b": "Provocative programmes from {neighbour} were condemned by the Committee. Citizens are advised to tune to our own stations."}
+      ],
+      "evening": [
+        {"h": "The radio from {neighbour} is listened to", "b": "Broadcasts from {neighbour} are heard in kitchens and cellars across the city. The jamming works on only half the wavelengths."},
+        {"h": "Whispered news from across the border", "b": "People gather by the window with the set turned low. They say {neighbour} reports what our press does not."}
+      ]
+    },
+    "border_incident": {
+      "morning": [
+        {"h": "Frontier guards alert and vigilant", "b": "Our border guards repelled a provocation near {district}. Citizens can sleep soundly."},
+        {"h": "Peace at the frontier, vigilance rewarded", "b": "A minor incident at the frontier was settled by our guards. The enemy gained nothing."}
+      ],
+      "evening": [
+        {"h": "Shots at the frontier", "b": "Guards fired near {district}. The press will say provocateurs; the villagers say a family trying to cross."},
+        {"h": "Another night at the wire", "b": "A crossing attempt near {district} ended badly. Names are not published."}
+      ]
+    },
+    "delegation": {
+      "morning": [
+        {"h": "Friends from {neighbour} visit our factories", "b": "A delegation from {neighbour} toured the city and praised its tidy streets and eager workers."},
+        {"h": "Delegates from {neighbour} amazed", "b": "Visitors from {neighbour} were received with bread, salt and speeches. They called our progress an example."}
+      ],
+      "evening": [
+        {"h": "{neighbour}'s delegates saw the clean streets", "b": "Visitors from {neighbour} saw the model district and the new school. They did not see the queue behind it."},
+        {"h": "A tour with a script", "b": "The delegation from {neighbour} was guided carefully; every door they were shown had been prepared."}
+      ]
+    }
+  },
+  "quiet": {
+    "morning": [
+      {"h": "A day of steady work", "b": "Our factories, mines and fields carried on their work in good order. No special news was reported."},
+      {"h": "Calm and confident labour", "b": "The city began another working day with discipline and good humour. The Plan advances."}
+    ],
+    "evening": [
+      {"h": "A quiet day, by the ledger", "b": "Nothing broke today. The queues were as long as yesterday, which is the one piece of news the press will not print."},
+      {"h": "Nothing happened, and that is not nothing", "b": "No strikes, no collapses, no speeches worth remembering. People counted their coins and their coal."}
+    ]
+  },
+  "slogans": [
+    "One more shift for the Plan!", "The Plan is the people's own work.", "Bread, coal and steel: the three friends of progress.",
+    "A tidy workshop is a free workshop.", "Learn today, build tomorrow.", "Vigilance is the sister of peace."
+  ],
+  "human": [
+    "{name}, a crane operator at {district}, has been awarded a certificate for twenty accident-free months.",
+    "The choir of {district} will perform on Sunday afternoon. Entrance is free; coats may be left in the hall.",
+    "{name}, a midwife of the east clinic, reports a busy week and asks mothers to keep their appointment cards.",
+    "Schoolchildren of {district} collected two tons of scrap metal for the autumn drive.",
+    "{name}, a night-school student in {district}, finished the evening course in bookkeeping with distinction.",
+    "A new tram timetable is on display at the station. {name}, the dispatcher, asks passengers to read it before complaining.",
+    "The chess club of {district} invites beginners. {name} promises to lose the first game to anyone.",
+    "{name}, a baker, has been thanked by neighbours for keeping the oven warm through a cold week."
+  ],
+  "ads": [
+    "Exchange: one room with stove, {district}, for two small rooms anywhere. Ask for {name}.",
+    "Lost: a grey winter scarf near the market. Return to the porter of {district}, reward of tea.",
+    "Evening lecture on the repair of household clocks, Thursday, the House of Culture.",
+    "Wanted: a second-hand bicycle in good condition. Inquire with {name}, {district}.",
+    "Lessons in the accordion, modest rates. {name}, third floor; complaints about the stairs not accepted.",
+    "Found: one child's glove, left. Claim at the post office, window two."
+  ],
+  "sport": [
+    "{club1} beat {club2} {s1}:{s2} before {crowd} spectators.",
+    "{club1} and {club2} drew {s1}:{s2} on a heavy pitch; the referee needed a bodyguard.",
+    "{club2} surprised {club1} with a {s2}:{s1} win. The bar at the stadium ran out of beer."
+  ],
+  "letters_morning": [
+    "I thank the Plan for my new boots. Signed, a grateful lathe operator.",
+    "Our brigade pledges ten percent more by the spring. Signed, the third shift.",
+    "The bread is excellent and the clinics are kind. Signed, a mother of three.",
+    "Let us learn to read the newspaper as carefully as we read the weather. Signed, a schoolteacher."
+  ],
+  "letters_evening": [
+    "I waited four hours for the bread and the shop closed in front of me. Signed, a tram driver.",
+    "The mine props are rotten and the foreman knows it. Signed, a shift of miners.",
+    "My daughter's school has no coal, and the head teacher is not allowed to say so. Signed, a mother.",
+    "They printed my letter and changed every sentence. This one is unchanged. Signed, a clerk."
+  ],
+  "editorial": {
+    "Loyal satellite": ["Friendship with the Union is the shield of our peace. Let every citizen remember this when he counts his blessings."],
+    "Managed autonomy": ["A wise city keeps its friends close and its accounts closer. Our course is our own, firmly and calmly."],
+    "Reform communism": ["The Plan must listen as well as speak. A better table, a better school, a better clinic: this is the people's cause."],
+    "Hardline crackdown": ["Vigilance is the first duty of the citizen. Whoever whispers in the queue works for the warmonger."],
+    "Open break": ["The city speaks for itself, and its voice is heard. Let no one confuse independence with isolation."],
+    "Unrest": ["The Committee asks for calm and order in every district. The Plan will be explained to those who have questions."]
+  },
+  "tips": [
+    "Count the queue yourself. Do not ask the person who reports it.",
+    "Compare this month with the same month last year. Propaganda dislikes anniversaries.",
+    "When a figure improves exactly as fast as an inspection approaches, write down the inspection date beside it.",
+    "Ask the nurse, the stationmaster and the baker. They have no reason to flatter anyone.",
+    "Copy this sheet by hand. Do not sign it. Do not keep the only copy."
+  ],
+  "clubs": ["Steelworks Rovers", "Coal Basin United", "Fields Athletic", "Rail Yard Sparks", "University Owls", "Old Town Wanderers"],
+  "names": {
+    "first": ["Anna", "Marek", "Jana", "Peter", "Eva", "Tomas", "Ilona", "Gabor", "Lenka", "Viktor", "Maria", "Karel"],
+    "last": ["Novak", "Horvath", "Kovac", "Balog", "Prochazka", "Varga", "Sedlak", "Molnar", "Dvorak", "Toth", "Kral", "Szabo"]
+  },
+  "weather": {
+    "dry": "Dry and clear over the districts, light winds.",
+    "mixed": "Changeable skies, showers possible in the afternoon.",
+    "wet": "Heavy rain in the lowlands; fields will be soft.",
+    "cold": "Frost expected overnight; coal stoves recommended."
+  }
+}
