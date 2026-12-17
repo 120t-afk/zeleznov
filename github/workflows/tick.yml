@@ -1,0 +1,74 @@
+name: tick-and-publish
+
+on:
+  schedule:
+    - cron: "30 5 * * *"    # morning edition, 05:30 UTC
+    - cron: "30 17 * * *"   # evening edition, 17:30 UTC
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "Which edition to print"
+        type: choice
+        options: [morning, evening]
+        default: morning
+      fast_forward:
+        description: "Days to fast-forward first (0 = none)"
+        default: "0"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: zeleznov
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Choose the edition
+        id: ed
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          CHOSEN: ${{ inputs.edition }}
+        run: |
+          if [ "$EVENT" = "schedule" ]; then
+            if [ "$SCHEDULE" = "30 5 * * *" ]; then echo "edition=morning" >> "$GITHUB_OUTPUT"; else echo "edition=evening" >> "$GITHUB_OUTPUT"; fi
+          else
+            echo "edition=$CHOSEN" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Fast-forward (manual runs only)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.fast_forward != '0' }}
+        env:
+          DAYS: ${{ inputs.fast_forward }}
+        run: python sim/run.py ff "$DAYS"
+
+      - name: Advance the city and print the paper
+        run: python sim/run.py ${{ steps.ed.outputs.edition }}
+
+      - name: Save the city's memory and the papers
+        run: |
+          git config user.name "zeleznov-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.json site
+          git diff --staged --quiet || git commit -m "${{ steps.ed.outputs.edition }} edition"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
