@@ -1,6 +1,6 @@
 {
   "city": "Železnov",
-  "start_date": [1950, 12, 13],
+  "start_date": [1950, 12, 17],
   "seed": 1950,
   "brains_per_district": 20,
   "plan_period_days": 30,
