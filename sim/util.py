@@ -1,6 +1,8 @@
 """Small helpers shared by all modules."""
 import datetime
+import json
 import math
+import pathlib
 
 
 def clamp(x, lo=0.0, hi=1.0):
@@ -32,3 +34,6 @@ def num(n):
 
 def pick(rng, items):
     return items[rng.randrange(len(items))]
+
+
+EXTRA = json.loads((pathlib.Path(__file__).parent / "data" / "extra.json").read_text(encoding="utf-8"))

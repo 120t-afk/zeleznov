@@ -28,3 +28,8 @@ td{padding:.25rem;border-bottom:1px solid var(--line)}td:last-child,th:last-chil
 .editorial p{font-style:italic;font-size:1.1rem}
 ul.list{list-style:none;padding:0}ul.list li{padding:.4rem 0;border-bottom:1px solid var(--line)}
 a{color:var(--red)}
+.league td:nth-child(2),.league th:nth-child(2){text-align:left}
+.league td,.league th{text-align:right}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem;margin-top:.6rem}
+.card{border:1px solid var(--line);padding:.5rem .7rem;font-size:.9rem}
+.box td:first-child,.box th:first-child{text-align:left}

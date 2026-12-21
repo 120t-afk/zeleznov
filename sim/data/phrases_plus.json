@@ -1,0 +1,218 @@
+{
+  "events": {
+    "weather_record": {
+      "morning": [
+        {"h": "The station records the {what}: {value}", "b": "The Meteorological Office reports the {what} so far, {value}. The citizens are thanked for their patience, and the coal merchants for their calm."},
+        {"h": "A day for the weather books", "b": "The observer at the city station wrote down the {what}: {value}. The register has been shown to the Committee, which found it in order."}
+      ],
+      "evening": [
+        {"h": "The {what}: {value}", "b": "The thermometer at the station has seen the {what}, {value}. The coal merchants and the umbrella menders are said to be the only ones pleased."},
+        {"h": "{value}, and a queue at the stove shop", "b": "The {what} brought people to the shops for stoves, boots and kettles that are no longer in stock. The register says {value}."}
+      ]
+    },
+    "league_champion": {
+      "morning": [
+        {"h": "{club}: champions of season {season}!", "b": "The supporters carried the cup through the district to the sound of three brass bands. The Committee congratulates the sports collective on a season of discipline."},
+        {"h": "Cup for {club}", "b": "After a season of hard and honest football, {club} lifted the championship cup. The Plan has a fine example to follow."}
+      ],
+      "evening": [
+        {"h": "{club} win the league, and the stadium bar runs dry", "b": "The title came after a season in which the best player was transferred twice and the referee once. The supporters celebrated until the curfew bell, and a little after."},
+        {"h": "A title for {club}, a day of rest for nobody", "b": "{club} took the cup of season {season}. The shifts that started late are being counted in the district office."}
+      ]
+    }
+  },
+  "weather": {
+    "snow": "Snow over the districts; roads to the pits cleared and gritted.",
+    "frost": "Hard frost under grey skies; coal stoves recommended.",
+    "clearfrost": "Clear and bitterly cold; the reservoir is freezing at the edges.",
+    "hot": "Hot and dry; field work from dawn, shade for the noon hour.",
+    "storm": "Thunderstorms and strong winds; roof repairs postponed until the sky agrees."
+  },
+  "citizen_morning": [
+    "{name}, a {job} of {district}, rose at half past four, drank a glass of tea and arrived at work eleven minutes early. 'The day belongs to those who start it,' says {name}. By noon the work stood a third ahead of the norm, and the canteen soup was declared excellent.",
+    "At {district}, {name} the {job} has not missed a shift in {n} years. Colleagues say {name} hums at the machine, and the machine, they add, hums back. The brigade pledged to match this record by the spring.",
+    "A day with {name}, {job}: tram at 5:20, a greeting from the porter, a shift of honest work, a lecture at the House of Culture in the evening. 'There is not a minute wasted,' says {name}, 'unless the tram is late, and it never is.'",
+    "{name} is a {job} of {district} and a parent of three. The day starts at 5:00, the kindergarten opens at 6:00, and the work begins at 6:30. 'The state looks after the children, so I look after the plan,' says {name}.",
+    "The brigade leader at {district} points to {name}, a {job}, as the example. {name} fulfilled the norm by {n} percent in the last month and gave the whole premium to the new library. 'Books are warm,' says {name}.",
+    "Meet {name}, {job}, {district}. Breakfast at six, lunch from the factory canteen at noon, a walk by the river after the shift. 'A fed man works, a rested man works better,' says {name}, who plans to do both."
+  ],
+  "citizen_morning_cast": [
+    "Our readers know {name}, the {job} of {district}. This week {name} again rose before the siren, and again the brigade was ahead of its norm. 'Habits,' says {name}, 'are the engine of the Plan.'",
+    "We visited {name}, {job} at {district}, once more. The flat is warm, the table is laid, the children read aloud. 'Nothing has changed,' says {name}, 'except that everything has improved.'"
+  ],
+  "citizen_evening": {
+    "hungry": [
+      "{name}, a {job} in {district}, stood {hours} hours in the bakery line before the shift and was late for it. At noon the soup was thin, in the evening the stove was cold. At home they are counting the slices.",
+      "In {district} {name}, a {job}, gave half a loaf to a neighbour and kept half for two. 'It is not a great sacrifice,' says {name}. 'It is the whole loaf, divided.'"
+    ],
+    "afraid": [
+      "{name}, a {job} of {district}, now says goodbye to the family at the door and speaks only about the weather at work. Two colleagues were taken from the shift last week and have not been mentioned since.",
+      "In {district}, {name} the {job} has learned to keep the radio low and the opinions lower. A man at the next bench has started listening a little too well."
+    ],
+    "hopeful": [
+      "{name}, a {job} in {district}, says things are better than last winter: the stove draws, the bread arrives, the foreman has stopped shouting. It is a small thing, {name} admits, and it is the whole of a life.",
+      "{name}, {job}, {district}, bought boots this week without standing in line. 'I keep looking at them,' {name} says. 'They are better than the picture of the boots in the newspaper.'"
+    ],
+    "tired": [
+      "{name}, a {job} of {district}, started at five, worked the double shift, queued for {hours} hours and carried the water up three floors. 'A day like any day,' says {name}, 'only longer.'",
+      "In {district}, {name} the {job} counted the day: tram, shift, queue, stove, sleep. The only thing that was not in the plan was the neighbour who shared her tea."
+    ]
+  },
+  "mood_official": [
+    "Correspondents who questioned citizens at the factory gates and tram stops report that {pct} percent described themselves as cheerful or very cheerful. The remainder, the Institute notes, were in a hurry.",
+    "Public confidence stands at {pct} percent, the highest of the season, according to the People's Institute of Opinion.",
+    "'{pct} percent are content,' reports the Institute. 'The remaining few are content with a reservation.'"
+  ],
+  "mood_truth": [
+    "Counted mood: {pct} percent. This morning's paper printed {official}. The difference is made up of what people say only at home.",
+    "We asked on stairwells and benches, not at the factory gate. {pct} percent said they were getting by. The morning paper says {official}."
+  ],
+  "topics": {
+    "bread": ["the bread queue and who is first", "how thin the ration has become"],
+    "radio": ["what the foreign radio said last night", "which station is not jammed this week"],
+    "rumour": ["who is whispering and who is listening", "a rumour about the advisers"],
+    "strike": ["the stoppage and the bonus nobody has seen", "whether the foreman will give way"],
+    "informers": ["who may be listening", "lowered voices and open windows"],
+    "departures": ["who left last night and who will follow", "the price of a safe crossing"],
+    "football": ["Sunday's match and the referee", "the league table, which at least is honest"],
+    "prices": ["the price of coal and boots", "the market, where everything is dearer than yesterday"],
+    "weather": ["the cold, and whose chimney draws best", "the weather, which nobody has managed to correct yet"]
+  },
+  "notices": [
+    "Saturday 9:00. Clean-up of the pit bathhouse park. Bring your cousin, bring a rake.",
+    "Sunday 11:00. Blood donation at the City Polyclinic. Miners give first.",
+    "Monday 17:00. Accordion circle at the House of Culture. New members welcome; instruments provided.",
+    "Tuesday 18:00. Evening course in bookkeeping, Hviezdoslav school, room 4. Pencils are not provided; arguments are.",
+    "Wednesday 19:00. The pit choir seeks tenors. No tenor has yet been refused on grounds of enthusiasm.",
+    "Thursday 17:30. Lecture on the repair of household stoves, Old Town library. Soot expected.",
+    "Friday 16:00. Free vaccination day at the polyclinic, windows 1 to 3. Bring the card, not the excuse.",
+    "Saturday 14:00. Children's matinee at Kino Pokrok. Miners' families free on presentation of the pit card.",
+    "Sunday 10:00. Chess tournament for beginners in the House of Culture. {name} promises to lose the first game.",
+    "Monday 18:30. German and Hungarian conversation circle at the People's Library. Bring vocabulary and patience."
+  ],
+  "pledges": [
+    "The brigade of {name} at {district} pledges {pct} percent above the plan for the coming quarter, in honour of the anniversary of the Liberation.",
+    "{name}, a {job_hint}of {district}, has signed a personal pledge of {pct} percent above the norm. The brigade has answered with a pledge of its own.",
+    "Young workers of {district} pledge {pct} percent over the norm and a reading hour every week. The first pledge is checked daily; the second, the library hopes, also.",
+    "At {district} the second shift has challenged the third: {pct} percent above plan, loser pays the tea. The first shift has declined to bet."
+  ],
+  "holidays": {
+    "christmas": {
+      "notices": [
+        "Evening. The great tree on the main square is lit by two schoolchildren. Choir, hot tea at the People's Store stall.",
+        "26 December, 15:00. Father Frost at the House of Culture. Presents for every child of the brigades. Admission free, appetite required.",
+        "The folk ensemble performs the traditional nativity play at the House of Culture and, weather permitting, on the square at noon.",
+        "The pits, furnaces and boiler houses are manned by volunteers at holiday pay and the traditional double soup."
+      ],
+      "editorial": [
+        "Some comrades ask whether the people's state has abolished the holidays of our grandmothers. It has not. It has given the songs and the customs of the village a warm hall, a lit tree and an audience that has eaten supper.",
+        "Thanks is also a production force. Rest tonight, comrades. Eat well. Sing if the choir has left you the strength. The new year begins soon, and, as is local custom, we shall finish it before it ends."
+      ]
+    },
+    "newyear": {
+      "notices": [
+        "31 December, 23:00. New Year's Eve dance at the House of Culture. The accordion circle attends in full strength.",
+        "1 January. The Kino Pokrok shows the holiday programme from 14:00. Children under twelve are free.",
+        "The ski section of the sports club opens the season on the slopes on Sunday. Beginners carried up the gentle slope free of charge."
+      ],
+      "editorial": [
+        "A year is a ledger. Tonight the city closes it, counts the coal, the bread and the friends, and opens a clean page. Let it be written with an honest hand."
+      ]
+    },
+    "mayday": {
+      "notices": [
+        "10:00. May Day parade from the station to the main square. Brigades march by district; bands by seniority.",
+        "13:00. People's picnic by the reservoir. Bring a blanket; the sausages are provided by the cooperatives.",
+        "20:00. Folk dances at the House of Culture. The accordion circle has the evening."
+      ],
+      "editorial": [
+        "The first of May belongs to everyone who ever carried a tool. On this day the banners are raised, the brass is polished and the city walks together, in step or not, as the band permits."
+      ]
+    },
+    "harvest": {
+      "notices": [
+        "Saturday and Sunday. Harvest fair on the main square: bread, honey, beer and prize-winning vegetables.",
+        "The tractor stations open their doors on Sunday for children. Please do not climb on the tractors; they are very shy."
+      ],
+      "editorial": [
+        "At the harvest fair the city sees what the cooperatives have grown. The best onion is judged by a panel of three; the best opinion is not judged at all."
+      ]
+    }
+  },
+  "holiday_evening": {
+    "christmas": ["The tree is lit, and the stoves in the side streets are cold. Someone has put a candle in the window for those who did not come home."],
+    "newyear": ["A new year starts on the same empty shelves as the old one. Many hoped it would be different. Many hoped quietly."],
+    "mayday": ["The banners were large, the crowd was told to cheer, and the cheering was recorded. Those who stayed at home were not recorded."],
+    "harvest": ["The fair displayed the best of the harvest. What the district office takes first was displayed on a separate lorry, which did not come."]
+  },
+  "culture_truth": [
+    "The picture {title} (Westmark Pictures) is not on the posters. It is still discussed in the canteens, in lowered voices, as if the plot could be overheard.",
+    "{title} from Westmark was shown at the late hour by popular request, and the queue was longest for exactly that show."
+  ],
+  "year_review": [
+    "The year in brief: what the thermometer, the register and the clerks recorded. The figures below are counted, not printed."
+  ],
+  "slogans": [
+    "A warm stove is a fulfilled plan.", "Read a book, repair a boot, finish a shift.", "Every brigade a family, every family a brigade.",
+    "The bread of today is the harvest of the cooperatives.", "Good tools, clean hands, honest norms."
+  ],
+  "human": [
+    "{name}, a {job_hint}of {district}, has taught thirty neighbours to read the tram timetable. The timetable is said to be grateful.",
+    "The library of {district} reports that borrowing is up by a third. The detective novel remains the most popular genre, and the least admitted.",
+    "{name}, a typesetter, found a misprint in the proof of the winter calendar and saved the Ministry from a Wednesday in January with thirty-two days.",
+    "The kindergarten at {district} welcomed its fortieth child this week. {name}, the head, asks for crayons, patience and one more stove.",
+    "Brigade {n} of {district} has repaired the roof of the school during the weekend. Nobody was asked; everybody came.",
+    "{name}, a night-school graduate, has been awarded a certificate in welding. The first weld is displayed at the school and has been admired by two inspectors.",
+    "The photography circle of {district} opens an exhibition of workshop portraits. Visitors are asked to look at the faces and not at the framing.",
+    "{name}, a retired railwayman, is back at the station every morning to check the clocks. They are all two minutes slow, says {name}, and nobody has proved otherwise."
+  ],
+  "ads": [
+    "Exchange: two-room flat, quiet street, famous cat, for three-room flat near the steelworks. Cat negotiable; flat is not. Apply to {name}, {district}.",
+    "Wanted: bookshelf, solid, unpretentious. Will trade a complete run of the harvest edition. Inquire with {name}.",
+    "Piano lessons for miners' children, Tuesdays and Thursdays, {name}, Square of Freedom 4. The first lesson is free; talent already present.",
+    "Found: one ladder on the reservoir works road. Its owner may collect it after describing, convincingly, the ladder's opinion of heights.",
+    "Lost: black accordion, near Kino Pokrok. Reward: two matinee tickets and the gratitude of the accordion circle, which is considerable.",
+    "Required by the cooperative: twelve hands for beet thinning from Monday. Payment daily, in cash and, as advertised, chocolate.",
+    "Swap: a father's bicycle, good bell, for a child's skates, size rising. Apply: {name}, {district}.",
+    "German conversation circle seeks native speakers and patient grandmothers. Thursdays, 18:00, People's Library.",
+    "Tenors wanted for the pit choir. Rehearsals Wednesday, 19:00, second door of the House of Culture, follow the singing."
+  ],
+  "letters_morning": [
+    "'Why is the tram always full at five?' asks {name} of the geologists' office. Because, comrade, at five the whole city goes home at once, being a city of workers with excellent collective punctuality. The Editor",
+    "'I found a wallet at the pit gate and returned it,' writes an anonymous hewer of the third shift. The owner confirms receipt. We print this as a reminder of what the western papers would call unbelievable. The Editor",
+    "'More books in Hungarian in the library, please. My grandmother reads only Hungarian,' writes {name}, age 11. Granted. Words carry no nationality in the People's Library. The Editor",
+    "'A bench by the reservoir, for the old men who watch the dam go up,' writes {name}, retired. The bench has been ordered. It will have a back, so that a man may watch progress comfortably. The Editor",
+    "'The coal arrived Tuesday, stacked, and the young men refused tea,' writes {name}, 74, of {district}. The young men have been informed that tea is also a form of gratitude. The Editor"
+  ],
+  "letters_evening": [
+    "The coal came, but half of it was stone. We burned the stone anyway, in the spirit of the Plan. Signed, a pensioner of the Old Town.",
+    "They asked my opinion of the new tram line at the gate. I said it was fine. It is fine. I did not say that it does not stop where we live. Signed, a loader.",
+    "My son's school photograph was retouched to remove the empty chair. We keep the original in a book. Signed, a mother.",
+    "Please, stop printing what the harvest was. Tell us what the bread weighs. Signed, a baker."
+  ],
+  "gossip_calm": [
+    "They say the bakery in {district} gets its flour on Tuesdays, and that is why the line is longest on Wednesdays.",
+    "Someone swears the new stove in {district} burns half the coal and gives twice the heat. Nobody has seen it.",
+    "A tram conductor claims the timetable was written by someone who has never waited at a stop.",
+    "In {district} they whisper that the foreman's wife is the only one who knows where the spare boots are."
+  ],
+  "gossip_hot": [
+    "In {district} they say the advisers have started counting the stoves, and nobody knows why.",
+    "A neighbour heard from a cousin that the border post near {district} has doubled its night shift.",
+    "It is whispered in the queue that this morning's figures were written the day before.",
+    "They say a loaf at the market now costs a watch. Nobody has the watch to check."
+  ],
+  "tips": [
+    "Ask the person who queues, not the person who reports.",
+    "A figure without a name behind it is only a wish.",
+    "Look at the price of bread in the market, not in the shop window."
+  ],
+  "editorial": {
+    "Loyal satellite": ["The Plan has enemies. It also has us. Vigilance does not mean suspicion of one's neighbour; it means guarding the broken seal, the padded invoice and the private arrangement that becomes permanent when nobody looks."],
+    "Managed autonomy": ["A city that fulfils its own plan may also choose its own friends. Let the visitors from every border be received with bread, salt and a careful ledger."],
+    "Reform communism": ["It is not enough to fulfil the plan. The plan must also be asked how the table looks, how the school sounds and how the clinic waits. We ask, and we expect answers."],
+    "Hardline crackdown": ["Order is not an insult to freedom; it is its fence. The city will keep the fence mended, and the gate watched."],
+    "Open break": ["A city that speaks for itself will be heard, and also tested. Calm, comrades, and a full bunker."],
+    "Unrest": ["In difficult days the Plan asks for patience. The Committee has heard the voices and will answer them in the proper order."]
+  }
+}

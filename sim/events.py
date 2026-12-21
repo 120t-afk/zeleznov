@@ -4,6 +4,8 @@ from util import pick
 
 def add(state, kind, importance, **params):
     state["events"].append({"kind": kind, "importance": round(importance, 2), "params": params})
+    year = state.setdefault("tally", {}).setdefault(str(state.get("year", 0)), {})
+    year[kind] = year.get(kind, 0) + 1
 
 
 def top(state, n):

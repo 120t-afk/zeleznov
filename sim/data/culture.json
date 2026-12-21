@@ -1,0 +1,28 @@
+{
+  "adj": ["Last", "Bright", "Iron", "Quiet", "Long", "Honest", "Second", "Distant", "Narrow", "Golden", "Winter", "Silent", "Open", "Early", "Hard", "Warm", "Faithful", "Little"],
+  "noun": ["Furnace", "Harvest", "Bridge", "Brigade", "Lamp", "Spring", "Orchard", "Signal", "Mill", "Train", "Border", "Courtyard", "Tractor", "Anvil", "River", "Wedding", "Letter", "Station", "Locksmith", "Accordion"],
+  "place": ["the Valley", "the North Gate", "the Old Town", "the Reservoir", "the Marshes", "the Plain", "the Pit", "the Frontier"],
+  "season": ["Spring", "Summer", "Autumn", "Winter"],
+  "film_patterns": ["The {adj} {noun}", "{noun} of {place}", "The {adj} {season}", "When the {noun} Sang", "The {noun} and the {noun2}", "Night at the {noun}", "{adj} Hands", "Letters from {place}"],
+  "film_blurbs": [
+    "A young crew, a doubtful foreman and the night the {noun} was saved.",
+    "A comedy of errors in which a {noun} is mislaid and a whole district goes looking.",
+    "A family drama across three winters, ending, as such films must, at a wedding.",
+    "Two brigades, one {noun}, and a friendly argument that nearly stops the Plan.",
+    "A quiet picture about a schoolteacher, a late train and the long way home.",
+    "An adventure on the frontier: a lost child, a stubborn guard and a good dog."
+  ],
+  "book_patterns": ["{noun} and {noun2}", "The {adj} {noun}", "Notes from {place}", "A {season} in {place}", "The Book of the {noun}", "{adj} Roads"],
+  "book_kinds": ["novel", "poems", "stories", "memoir", "reportage", "detective novel", "children's book"],
+  "music_patterns": ["{noun} Suite", "Cantata for {place}", "Symphony of the {adj} {noun}", "Dances from {place}", "Ballad of the {noun}", "{adj} Waltz"],
+  "ensembles": ["the Miners' Choir", "the Steelworks Orchestra", "the Folk Ensemble", "the Railwaymen's Brass Band", "the University Quartet", "the Children's Choir"],
+  "venues": ["the House of Culture", "the concert hall", "the main square", "the Kino Pokrok hall"],
+  "times": ["16:00", "18:30", "19:00", "20:30", "21:00"],
+  "origins": [
+    {"key": "own", "label": "Železnov Film", "weight": 3},
+    {"key": "union", "label": "Union Studios", "weight": 3},
+    {"key": "karpatia", "label": "Karpatia Film", "weight": 2},
+    {"key": "dravia", "label": "Dravia Film", "weight": 1},
+    {"key": "westmark", "label": "Westmark Pictures", "weight": 0.4}
+  ]
+}

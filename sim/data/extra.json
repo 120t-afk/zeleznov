@@ -1,0 +1,16 @@
+{
+  "clubs": {"steel": "Steelworks Rovers", "coal": "Coal Basin United", "fields": "Fields Athletic",
+            "rail": "Rail Yard Sparks", "univ": "University Owls", "market": "Old Town Wanderers"},
+  "currency_names": {"CZK": "koruna", "PLN": "zloty", "HUF": "forint", "NOK": "krone", "USD": "dollar"},
+  "resource_labels": {"steel": "steel", "coal": "coal", "wheat": "grain", "transit": "rail transit",
+                      "ideas": "university and press", "services": "market services"},
+  "nation_weights": {"hungarian": 1, "czech": 1, "slovak": 1, "polish": 1},
+  "jobs": {
+    "steel": ["smelter", "crane operator", "rolling-mill hand", "foundry apprentice", "furnace tapper"],
+    "coal": ["master hewer", "lamp-room keeper", "pit mechanic", "timberman", "winding-engine driver"],
+    "fields": ["tractor driver", "dairy hand", "beet-field brigade leader", "granary keeper", "farm bookkeeper"],
+    "rail": ["signalman", "customs clerk", "shunting yard foreman", "ticket clerk", "locomotive fireman"],
+    "univ": ["night-school student", "typesetter", "lecturer in engineering", "librarian", "newspaper proofreader"],
+    "market": ["baker", "tailor", "tram conductor", "stallholder", "watch repairer"]
+  }
+}

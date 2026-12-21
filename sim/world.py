@@ -2,11 +2,33 @@
 import random
 
 import brains
+import culture
 import demography
 import economy
 import events
+import league
+import names
 import politics
-from util import fictional_date
+from util import EXTRA, fictional_date, pick
+
+
+def make_cast(cfg):
+    """Six recurring citizens, one per district, so readers can follow them."""
+    rng = random.Random(f"cast-{cfg['seed']}")
+    return [{"district": dd["id"], "name": names.person(rng), "job": pick(rng, EXTRA["jobs"][dd["id"]])}
+            for dd in cfg["districts"]]
+
+
+def migrate(state, cfg):
+    """Give an older saved city the newer parts, so it can keep living."""
+    state.setdefault("league", league.new_league(cfg))
+    state.setdefault("cast", make_cast(cfg))
+    for key, value in (("records", {}), ("wx_month", {}), ("rate_hist", {}), ("brain_hist", {}),
+                       ("tally", {}), ("year_pop", {}), ("recent_names", []), ("year", 0)):
+        state.setdefault(key, value)
+    if "culture" not in state:
+        culture.refresh(state, random.Random(f"culture-{cfg['seed']}"), state["day"])
+    return state
 
 
 def new_state(cfg):
@@ -39,7 +61,28 @@ def new_state(cfg):
         "events": [], "history": [], "last_edition": {},
     }
     politics.apply_profile(state, cfg, "technocrat")
-    return state
+    return migrate(state, cfg)
+
+
+def update_weather_stats(state, cfg, date):
+    w = state["weather"]
+    w["mm"] = round(max(0.0, w["rain"] - 0.7) * 6, 1)
+    month = state["wx_month"].setdefault(f"{date.year}-{date.month:02d}", {"t": 0.0, "n": 0, "mm": 0.0})
+    month["t"] += w["temp"]
+    month["n"] += 1
+    month["mm"] += w["mm"]
+    rec = state["records"]
+    for key, val, better, what, unit in (
+            ("tmax", w["temp"], lambda a, b: a > b, "warmest day on record", "degrees"),
+            ("tmin", w["temp"], lambda a, b: a < b, "coldest day on record", "degrees"),
+            ("rain", w["mm"], lambda a, b: a > b, "heaviest rain on record", "mm")):
+        old = rec.get(key)
+        if old is None:
+            rec[key] = [val, state["day"]]
+        elif better(val, old[0]):
+            rec[key] = [val, state["day"]]
+            if state["day"] > 40:
+                events.add(state, "weather_record", 0.45, what=what, value=f"{val:.0f} {unit}")
 
 
 def tick(state, cfg):
@@ -47,15 +90,32 @@ def tick(state, cfg):
     day = state["day"]
     rng = random.Random(f"{cfg['seed']}-{day}")
     date = fictional_date(cfg, day)
+    state["year"] = date.year
     state["events"] = []
+    state["year_pop"].setdefault(str(date.year), round(sum(d["pop"] for d in state["districts"].values())))
     economy.step_weather(state, rng, date)
+    update_weather_stats(state, cfg, date)
     brains.step_all(state, cfg, rng)
+    for dd in cfg["districts"]:
+        crowd = state["brains"][dd["id"]]
+        hist = state["brain_hist"].setdefault(dd["id"], [])
+        hist.append(round(sum(b["base"] for b in crowd) / len(crowd), 4))
+        del hist[:-150]
     economy.step(state, cfg, rng, date)
     events.detect(state, cfg, rng)
     demography.step(state, cfg, rng, lambda kind, imp, **p: events.add(state, kind, imp, **p))
     politics.step(state, cfg, rng)
     import neighbours
     neighbours.step(state, cfg, rng)
+    if date.weekday() == 5:  # Saturday: match day
+        league.play(state, cfg, rng, lambda kind, imp, **p: events.add(state, kind, imp, **p))
+    culture.refresh(state, rng, day)
+    for spec in cfg["resources"].values():
+        cur = spec["currency"]
+        hist = state["rate_hist"].setdefault(cur, [])
+        if len(hist) < day:
+            hist.append(round(state["rates"].get(cur, spec["base_rate"]), 5))
+            del hist[:-60]
     ds, m, dm = state["districts"], state["metrics"], state["demo"]
     n = len(ds)
     state["history"].append({

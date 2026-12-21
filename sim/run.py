@@ -15,6 +15,8 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "sim"))
 
+import brainpage  # noqa: E402
+import league  # noqa: E402
 import markets  # noqa: E402
 import paper  # noqa: E402
 import world  # noqa: E402
@@ -28,7 +30,7 @@ PAGE = string.Template((ROOT / "templates" / "page.html").read_text(encoding="ut
 
 def load_state():
     if STATE_FILE.exists():
-        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        return world.migrate(json.loads(STATE_FILE.read_text(encoding="utf-8")), CFG)
     return world.new_state(CFG)
 
 
@@ -63,13 +65,18 @@ def build_site(state):
             cards += (f'<section class="box"><h4>{label}</h4><h3><a href="{e["file"]}">{e["headline"]}</a></h3>'
                       f'<p>{html.escape(e["date"])}, issue {e["day"]}</p></section>')
     real = paper.measured(state)
+    leader = league.standings(state)[0]
     rows = [("Day", state["day"]), ("Population", num(real["population"])), ("Regime, by our measure", state["regime"]),
             ("Autonomy from the Union", f'{state["autonomy"]:.0f} / 100'), ("Truth Gap", f'{state["truth_gap"]:.0f}%'),
-            ("Grain reserve", f'{state["reserve"]:.0f} days')]
+            ("Grain reserve", f'{state["reserve"]:.0f} days'),
+            ("League leader", f"{leader[1]}, {leader[2]['pts']} points"),
+            ("Exchange rates", "live from the ECB" if state.get("rates_live") else "last known")]
     body = ('<header class="mast"><h1>Železnov</h1><p class="organ">A city of 600 000 that no one has seen</p></header>'
             f'<div class="grid2">{cards}</div><section class="box"><h3>The city today</h3>'
-            f'{paper.table(["", ""], rows)}</section>')
+            f'{paper.table(["", ""], rows)}'
+            '<p class="note"><a href="brains.html">Inside the brains: how the citizens are learning</a></p></section>')
     write_page(SITE / "index.html", "Železnov", body)
+    write_page(SITE / "brains.html", "Brains", brainpage.build(state, CFG))
     files = sorted((SITE / "editions").glob("*.html"), reverse=True)
     items = "".join(f'<li><a href="editions/{f.name}">{f.stem.replace("-morning", " · morning").replace("-evening", " · evening")}</a></li>' for f in files)
     write_page(SITE / "archive.html", "Archive", f'<h2>Archive</h2><ul class="list">{items}</ul>')
