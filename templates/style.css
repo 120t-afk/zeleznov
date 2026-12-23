@@ -33,3 +33,10 @@ a{color:var(--red)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem;margin-top:.6rem}
 .card{border:1px solid var(--line);padding:.5rem .7rem;font-size:.9rem}
 .box td:first-child,.box th:first-child{text-align:left}
+.box{overflow-x:auto}
+.mast h1{overflow-wrap:anywhere}
+.grid2{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+@media (max-width:640px){
+  table{font-size:.78rem}
+  th,td{padding:.2rem .15rem}
+}
