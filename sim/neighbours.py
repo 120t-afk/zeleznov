@@ -9,9 +9,6 @@ def step(state, cfg, rng):
     mean_hunger = sum(d["hunger"] for d in ds.values()) / len(ds)
     rail = next(dd["name"] for dd in cfg["districts"] if dd["id"] == "rail")
 
-    if rng.random() < 0.02:
-        nb["karpatia"]["attitude"] = clamp(nb["karpatia"]["attitude"] + 0.02, -1, 1)
-        add(state, "delegation", 0.3, neighbour="Karpatia")
     if u["defiance"] >= 0.4 and state["autonomy"] >= 40 and rng.random() < 0.03:
         u["trade_share"] = clamp(u["trade_share"] - 0.05)
         u["threat"] = clamp(u["threat"] + 0.03)

@@ -1,0 +1,801 @@
+{
+"topics": {
+"steel plan": {
+"group": "NEWS",
+"morning": "The Steelworks begins the new plan period in a mood of confidence, discipline and richly deserved pride. Furnace teams have fulfilled the monthly undertaking by {pct} per cent, and the city committee sends warm thanks to the Union for fraternal guidance and to every {job} whose skill keeps the metal bright. Banners across {district} remind citizens that more steel means more strength for Železnov, and citizens are reminded several times a day, which is only proper for news of this importance.",
+"leaflet": "Steel at {pct} per cent is the figure in the morning paper. Counted at the furnaces, the figure is less tidy. We saw {n} chimneys without smoke at the changeover and {n} wagons waiting for metal that had not yet been poured. The plan figures may be beaten. The metal still has to arrive."
+},
+"coal quota": {
+"group": "NEWS",
+"morning": "The Coal Basin has raised the quota banner for yet another month, fulfilling its undertaking by {pct} per cent. The miners' choir sang in honour of the achievement, and {name}, {job} at the pithead, expressed gratitude to the Union and to the city committee for equipment, canteens and clear organisation. Every extra tub sent to the surface, {name} declared, is a pledge of strength for the furnaces of Železnov and a gift of loyalty to our eastern friend.",
+"leaflet": "For coal, the morning paper offers {pct} per cent and a choir. At the pithead in the Coal Basin the count was quieter. {n} tubs reached the surface during a shift that called for {n}, and the canteen soup was finished before the next sitting. Praise the miners. Then count the tubs."
+},
+"collective fields": {
+"group": "NEWS",
+"morning": "The Collective Fields report a harvest of splendid promise, with grain deliveries {pct} per cent ahead of the friendly schedule. {name}, {job} in {district}, thanked the Union for tractors, seed and wise instruction in weather, while banners between the rows reminded every hand that bread is strength and strength is peace. Carloads of grain move toward Železnov in steady triumph, greeted at the city edge by citizens who understand a full store.",
+"leaflet": "Ahead by {pct} per cent would be welcome if the carts agreed with the banners. At the {district} store we counted the carts and then the sacks, and the chalk board was ahead of both by {n}. The fields have done honest work. The arithmetic has done more than the fields."
+},
+"rail yard and customs": {
+"group": "NEWS",
+"morning": "Rail Yard and Customs enjoyed a week of punctual arrival, courteous inspection and beautifully regular paperwork. Wagons from {neighbour} brought goods for Železnov workshops, and each careful {job} helped save {n} hours of handling time. The yard offers thanks to the Union for its railway guidance and to our neighbours for orderly trade, since order in the yard means order in the city and order in the city means progress.",
+"leaflet": "Punctual has a meaning, even in a yard full of forms. We counted {n} wagons from {neighbour} held past their marked time while {name}, {job} on the platform, explained that the goods were ready and the stamp was elsewhere. Trade moves at the speed of welcome. At customs, welcome arrives by form."
+},
+"press quarter": {
+"group": "NEWS",
+"morning": "The University and Press Quarter welcomes a fresh delivery of print paper beneath the plan. The People's Daily Voice will therefore appear fuller, brighter and more instructive than before, and the quarter thanks the Union and every {job} who keeps the presses turning. Students in {district} pursue their studies with pride, knowing that each edition repeats the cheering truth that Železnov grows stronger, calmer and better informed.",
+"leaflet": "Fuller and brighter is a fine promise to make after the paper has been counted. This week the quarter received enough print paper for {n} editions and required it for {n} editions more. Lecture notices were copied onto the backs of older notices, and the morning paper arrived late enough to become history by lunchtime. News travels quickly in Železnov. Sometimes it travels on the back of older news, and the Voice of Truth travels with it by hand."
+},
+"neighbour visit": {
+"group": "NEWS",
+"morning": "A delegation from {neighbour} visited the workshops of Železnov and departed full of admiration for our organisation. The visitors were welcomed in {district} with banners, music and expressions of gratitude to the Union for bringing socialist neighbours into fruitful contact. Every {job} in the delegation party pronounced our steel, our grain and our hospitality to be beyond praise, and the city gladly agreed with the findings.",
+"leaflet": "The delegation from {neighbour} admired the workshops of {district} for {n} hours. It admired the queue outside the workshop gate for rather longer, and said nothing about it in the visitor book. Hospitality is real in Železnov. So is the queue, even when it is not entered in the book."
+},
+"loans and radio": {
+"group": "NEWS",
+"morning": "Westmark offers loans with bright smiles and helpful conditions, yet Železnov thanks the Union and walks its own socialist road with steady confidence. Goods from neutral Alpenland pass correctly through Rail Yard and Customs, engineers from Dravia exchange experience as befits the third way, and even rival Karpatia is treated with the courtesy due to a fellow member of the bloc. Radio sets in {district} flats carry music and lectures from the Union, while every citizen knows that foreign voices are best enjoyed as weather from another country.",
+"leaflet": "The Union loan is praised in every paper, and Westmark smiles from its posters in {district} all the same. We counted radios tuned to western stations in {n} flats visited on our rounds, while lectures from the Union played in the corridor outside. Dravia is admired quietly in the University and Press Quarter and would be admired more loudly if admiration were printed. Independence is a fine word. It travels best when it can be heard at home."
+},
+"savings in crowns": {
+"group": "NEWS",
+"morning": "Citizens of Železnov answered the savings appeal with disciplined enthusiasm, entrusting their crowns to the city savings office in {district}. Deposits rose by {pct} per cent beneath the plan, and {name}, {job} at the counter, praised the thrifty spirit of a people building strength for the future. Every crown saved today, declared the office notice, becomes security tomorrow, and the savers formed a most patriotic order in the office.",
+"leaflet": "Savings rose by {pct} per cent, says the notice in {district}. At the counter the rise was measured in waiting time. {n} citizens stood for {n} hours to deposit crowns that bought less at the market on the way home. Thrift is a fine virtue. It should not need to be practised at the savings office and again at the shop."
+},
+"old town market": {
+"group": "DAILY LIFE",
+"morning": "Old Town Market opened its stalls beneath flags of plenty, offering vegetables, cloth and household goods at prices approved with great care. Shoppers in {district} praised fair dealing in crowns, honest measure and courteous words, and {name}, {job} behind a stall, thanked the Union for steady guidance to the markets of Železnov. A full basket and a friendly greeting send citizens home in excellent spirits.",
+"leaflet": "Plenty should keep the same price from stall to stall. In Old Town Market we asked the price of the same measure of potatoes at {n} stalls and heard {n} prices. At {n} stalls the scales disagreed with the chalk board by more than the potatoes could explain. The market is busy because the city needs food. The till asks for crowns and haléř that the chalk board never promised. Busy is not a synonym for plenty."
+},
+"shops and rations": {
+"group": "DAILY LIFE",
+"morning": "Shops across {district} display full shelves and windows arranged with socialist good taste. Assistant after assistant, each a credit to the shop counter, reported regular deliveries and satisfied citizens leaving with parcels wrapped in brown paper. The city committee receives thanks for orderly supply, and the Union receives gratitude for guidance that keeps Železnov households contentedly provided for.",
+"leaflet": "The windows of the shops in {district} are excellent. Behind them we counted shelves with {n} empty places and heard ration talk at the counter where delivery talk was expected. {name}, {job} behind that counter, could only offer the date of the next wagon. A fine window is a promise. This week the promise was better dressed than the shelf."
+},
+"trams": {
+"group": "DAILY LIFE",
+"morning": "Trams ran through {district} with clockwork regularity, bearing students, shoppers and workers in bright and cheerful cars. Every {job} reached duty without drama, and conductors were praised for courtesy, punctuality and clear announcement of every stop. The transport committee accepts the thanks of the city, and the city accepts the thanks of the committee, in the orderly manner proper to Železnov.",
+"leaflet": "Clockwork regularity lasted until the morning count. In {district} we counted {n} trams absent from the published times and {n} passengers waiting at a stop while a full tram passed without room. {name} reached work {n} hours late and was later praised for loyalty to the timetable. The timetable remains loyal to itself."
+},
+"housing repairs": {
+"group": "DAILY LIFE",
+"morning": "Repairs to flats in {district} advance beneath the housing programme with gratifying order. Teams of skilled workers, led by {name}, {job}, restored roofs, windows and stairways ahead of the friendly schedule by {pct} per cent. New paint in cheerful colours reminds tenants that care for the home is care for Železnov, and gratitude goes to the Union for its example in building for the people.",
+"leaflet": "The housing programme is ahead by {pct} per cent in the morning paper. In {district} we counted {n} flats still waiting for the roof repair promised before winter, and {name} keeps a bucket in the same corner where the bucket stood last month. Paint is welcome. A dry ceiling would be more welcome still, and would need less paint."
+},
+"schools and languages": {
+"group": "DAILY LIFE",
+"morning": "Schools in {district} proudly widen their lessons in Hungarian, Czech, Slovak and Polish, the living languages of our citizens. {name}, {job} in the classroom, thanked the Union for support and the city committee for textbooks in abundance, while pupils recited their greetings in four tongues and proved that Železnov speaks with many voices and a loyal heart. Parents praised the programme and took home the happy news in every language spoken at the table.",
+"leaflet": "Four languages are taught with great ceremony and, in {district}, with textbooks for {n} pupils in a class of {n}. {name} counted the shared books at the classroom door and the pupils waiting to read over a shoulder. A city can speak with many voices. It still needs enough books for each mouth to learn from."
+},
+"streets and winter roads": {
+"group": "DAILY LIFE",
+"morning": "Streets in {district} were swept before dawn by teams of cheerful workers, and lamps burned above clean pavements in good order. {name}, {job} with broom and cart, received thanks for keeping Železnov presentable to visitors from {neighbour}, while the city committee pointed with satisfaction to pavements free of disorder. Clean streets, bright lamps and steady snow clearing are signs of a city that knows its duty.",
+"leaflet": "At dawn in {district} we counted {n} lamps unlit and the same {n} patches of ice where the morning paper reported steady clearing. {name} walks to work with care and arrives with the news that the pavement has been keeping its own timetable. Cleanliness is next to pride in Železnov. Ice, unfortunately, is next to the door."
+},
+"house of culture": {
+"group": "DAILY LIFE",
+"morning": "The House of Culture opens a programme of lectures, exhibitions and dances in Hungarian, Czech, Slovak and Polish. Citizens in {district} may study improved methods, hear the miners' choir and learn the correct posture for folk dancing beneath portraits and slogans of welcome. {name}, {job} at the desk, thanked the Union for cultural guidance and promised that attendance would rise by {pct} per cent, a promise the notice board repeats in larger letters each week.",
+"leaflet": "Attendance is promised to rise by {pct} per cent at the House of Culture. On the evenings we counted, {n} seats stood empty in the lecture hall and the folk dancing class borrowed coats from the cloakroom for warmth. The programme is admirable and printed in four languages. Warmth, regrettably, is printed in none of them."
+},
+"kino pokrok": {
+"group": "DAILY LIFE",
+"morning": "Kino Pokrok welcomed grateful audiences to comfortable seats and a bright modern screen. The projectionist, {name}, {job} in the little room with the turning spools, was praised for steady pictures and clear sound, while citizens in {district} expressed thanks to the Union for advanced equipment. Films in Železnov arrive with messages of peace and progress, and audiences leave speaking of both with carefully regulated enthusiasm.",
+"leaflet": "The screen at Kino Pokrok is bright when the film is running. We counted {n} evenings interrupted between reels and {n} citizens turned from the door after the tickets were sold. {name} keeps the spools turning when the machine allows. Progress, like a film, is easiest to praise in the parts that are actually moving."
+},
+"miners' choir": {
+"group": "DAILY LIFE",
+"morning": "The miners' choir filled the hall with songs of coal, steel and grateful loyalty, led by {name}, {job} and conductor for the evening. Voices rose in {district} while banners reminded the audience that song strengthens the arm for work, and the Union was thanked for the cultural life of the pits. At the close, every singer was praised for the fullness of the sound and the discipline of the ranks.",
+"leaflet": "The choir sounded full from the back row, which is where the missing singers were also noticed. {n} voices were absent at the rehearsal in {district}, explained by overtime at the pit. The singing was good. It would have been fuller with the miners who were still at work below ground, raising coal for the hall heating."
+}
+},
+"calendar": [
+{
+"name": "New Year's Eve and New Year",
+"date": "31 December",
+"morning": "On the evening of 31 December the city gathers in Old Town Market as bells mark the passage into 1 January and New Year. The main slogan reads \"Peace, steel and full shelves for every home in Železnov\". Brass bands play until midnight, the House of Culture opens its doors without charge, and citizens carry greetings from the Union into a year of confident work.",
+"leaflet": "At midnight on 1 January the square is full of coats, greetings and bottles opened. Many citizens reach home by trams, carry leftovers from supper and begin the year as the year ended, in a queue for bread. The bells are punctual. The bakery is less so."
+},
+{
+"name": "Union Revolution Day",
+"date": "21 January",
+"morning": "At 10.00 in the Steelworks a ceremony marks Union Revolution Day with flags, a guard of honour and the slogan \"The Union guides, Železnov builds\". Workers march past the city committee, school pupils sing in four languages, and the House of Culture opens an exhibition on friendship between the Union and our city for visitors throughout the afternoon.",
+"leaflet": "The march on 21 January is shorter than the singing rehearsals before it. Many workers attend in coats borrowed for the morning, then return to shifts with cold hands. Pupils learn the slogan. By afternoon the flags are dry, committee photographs are filed, and the trams are full."
+},
+{
+"name": "Press Day",
+"date": "9 February",
+"morning": "Press Day on 9 February honours the printers, editors and paper carriers of the University and Press Quarter. The slogan in the print hall reads \"Clear print for clear minds\". Guided visits begin at 9.00, veteran printers set a memorial page in public, and the People's Daily Voice invites readers to inspect machines that turn morning news into evening certainty.",
+"leaflet": "On 9 February most readers see the presses after the morning paper has gone out late. Printers work through lunch, carriers fold copies in a cold corridor, and pupils take home corrected pages as souvenirs. The machinery is admired. The paper shortage is admired less and mentioned more quietly."
+},
+{
+"name": "Day of the Young Reader",
+"date": "26 February",
+"morning": "The Day of the Young Reader opens school and House of Culture reading rooms at 9.00 on 26 February. The slogan over the door reads \"A book in every satchel\". Pupils hear stories in Hungarian, Czech, Slovak and Polish, borrow books for home, and meet librarians who stamp each cover while parents applaud from the back of the hall.",
+"leaflet": "On 26 February the reading rooms fill before the doors are fully open and the best books leave within the hour. Pupils queue to borrow, share atlases at crowded tables and return wet bookmarks as evidence. Librarians stamp carefully. There are still more young readers than comfortable chairs."
+},
+{
+"name": "International Women's Day",
+"date": "8 March",
+"morning": "International Women's Day on 8 March is marked in factories, schools and the House of Culture with flowers, speeches and the slogan \"Women build Železnov with skilled hands\". Delegations thank women workers for steel, coal, grain and teaching, choirs perform at noon, and the miners' choir joins school pupils in a programme of gratitude lasting until 6.00.",
+"leaflet": "On 8 March women receive flowers at the factory gate and then return to the same benches, counters and classroom desks. Many carry the flowers home through crowded trams and put them in jars beside supper. The speeches are warm. The pair of hands at home is harder to arrange."
+},
+{
+"name": "Hungarian Culture Day",
+"date": "21 March",
+"morning": "Hungarian Culture Day on 21 March fills the House of Culture with Hungarian songs, embroidered cloth and school recitations. The welcome slogan reads \"Many tongues, one city\". Visitors hear lectures at 11.00 and 3.00, taste foods prepared by Old Town Market traders, and watch dancers finish the programme with a circle that needs no translation.",
+"leaflet": "On 21 March the Hungarian programme draws a full hall, a long cloakroom queue and chairs borrowed from neighbouring rooms. Dancers change boots between pieces while the audience talks in Hungarian, Czech and Slovak at once. The songs are excellent. Finding a seat is the hardest part of the culture."
+},
+{
+"name": "Day of the Tramway",
+"date": "3 April",
+"morning": "Day of the Tramway on 3 April honours drivers, conductors and repair teams in Rail Yard and Customs. Bright cars carry a banner with the slogan \"Careful wheels serve the whole city\". Free rides for school pupils run from 9.00 until noon, an old tram stands open for inspection, and conductors explain signals with great patience and clearer whistles.",
+"leaflet": "On 3 April passengers are invited to admire the trams and wait for them as usual. Drivers polish the car while cars run late through crowded streets. Conductors answer questions about brakes with the air of men guarding secrets. The free rides end at noon. The queues do not."
+},
+{
+"name": "Army Day",
+"date": "16 April",
+"morning": "Army Day on 16 April brings a dawn ceremony of flags and brass music in the Steelworks district. The slogan over the gate reads \"A watchful city sleeps in peace\". Soldiers display equipment from 10.00, school pupils march in neat columns, and representatives thank the Union for fraternal protection while families picnic near the railings with approved enthusiasm.",
+"leaflet": "On 16 April the display is fine and the route to it is crowded in coats. Soldiers stand for photographs while children count buttons and families save seats with handbags. By noon the march has passed, bands have packed instruments, and lunch is eaten standing beside the tram stop."
+},
+{
+"name": "Day of the Steelworker",
+"date": "27 April",
+"morning": "Day of the Steelworker on 27 April opens the furnaces to families from 8.00 in the Steelworks. The banner slogan reads \"Hot metal, cool heads, strong Železnov\". Veteran furnace teams demonstrate pouring for visitors, the city committee presents honours at noon, and Steelworks Rovers train nearby while brass music carries praise across the yard.",
+"leaflet": "On 27 April visitors watch steel from behind ropes and go home with warm faces and ringing ears. Steelworkers finish shifts after speeches, eat in canteens and hear names read aloud as if somebody else had done the work. The metal impresses. Applause competes with lunch."
+},
+{
+"name": "May Day",
+"date": "1 May",
+"morning": "May Day on 1 May begins with workers columns from all six districts carrying banners through Old Town Market. The slogan reads \"Work, peace and friendship with the Union\". After the march, families fill the Collective Fields edge with food, the miners' choir sings at 2.00, and football grounds open their gates for an afternoon of loyal recreation.",
+"leaflet": "On 1 May the march is long, speeches longer and picnic food tastes better outdoors. Workers carry banners, then baskets, while children practise slogans between bites. By evening paper flags are bent, grass is covered in crumbs and trams home are full."
+},
+{
+"name": "Liberation Day",
+"date": "9 May",
+"morning": "Liberation Day on 9 May marks the freeing of Železnov with wreaths in the Old Town Market and a ceremony at 11.00. The slogan reads \"Freedom kept by working hands\". Veterans stand beside city committee members, pupils lay flowers in four language groups, and the House of Culture opens its archive room for citizens to remember with disciplined gratitude.",
+"leaflet": "On 9 May wreaths are laid in good order and speeches are heard standing in cold wind. Veterans talk quietly while pupils shift beside flowers. Afterwards citizens clean graves, buy bread for family meals and tell children the older story in shorter sentences than the programme."
+},
+{
+"name": "Czech Culture Day",
+"date": "18 May",
+"morning": "Czech Culture Day on 18 May opens in the University and Press Quarter with songs, recitations and an exhibition of books in Czech. The slogan at the hall door reads \"A shared story enriches the city\". Lectures begin at 10.00 and 4.00, the school choir performs after lunch, and visitors compare borrowed editions with the proud patience of collectors.",
+"leaflet": "On 18 May the Czech books are handled as if they might improve under marks. Pupils read aloud in the hall while parents listen from the doorway and correct words they know from home. The exhibition closes at 6.00. Several visitors stay to discuss translations and miss the last tram."
+},
+{
+"name": "Day of the Street Cleaner",
+"date": "24 May",
+"morning": "The Day of the Street Cleaner on 24 May honours broom teams in every district with a ceremony at 7.00 in Old Town Market. The slogan on the handcart reads \"Clean streets honour the city\". Supervisors present certificates, school pupils draw the morning round, and the market traders provide breakfast for teams who have already swept the square before sunrise.",
+"leaflet": "On 24 May the square is clean enough for speeches by the time the cleaners sit down to breakfast. Their carts are decorated with ribbons while the side streets wait for Monday. Children copy the broom strokes in chalk. Teams eat quickly and return to corners littered by celebration."
+},
+{
+"name": "Children's Day and Sports Day",
+"date": "1 June",
+"morning": "Children's Day and Sports Day on 1 June join speeches to games in the University district from 9.00. The slogan reads \"Healthy children, fair play, strong Železnov\". University Owls coach school teams, Fields Athletic demonstrate passing, and the House of Culture gives every pupil a ribbon before lunch while parents applaud in correct socialist order.",
+"leaflet": "On 1 June children run races, lose ribbons, borrow boots and eat lunch on grass with crumbs in their socks. Parents who came to watch are pressed into service as timekeepers, ball retrievers and consolers of second place. Speeches praise youth. Youth remembers races, cakes and borrowed boots."
+},
+{
+"name": "Anniversary of the City",
+"date": "17 June",
+"morning": "The Anniversary of the City on 17 June celebrates Železnov with markets, music and a civic ceremony at noon in Old Town Market. The slogan reads \"Our city, our work, our future\". District delegations carry tools, books and grain samples past the city committee, the miners' choir sings, and Kino Pokrok shows a civic programme without charge until 8.00.",
+"leaflet": "On 17 June the city is praised by speakers standing in the warmest part of the square. Market traders sell ribbons, families photograph children beside banners and visitors buy food to carry home. The anniversary feels festive. The queues for bread feel ordinary, which is also civic truth."
+},
+{
+"name": "Slovak Culture Day",
+"date": "14 July",
+"morning": "Slovak Culture Day on 14 July fills the House of Culture with embroidered banners, recitations and songs in Slovak. The slogan over the stage reads \"Neighbours in language, neighbours in work\". Pupils meet visiting singers at 10.00, folk groups perform after lunch, and the evening programme teaches greetings to citizens who repeat every word with enthusiasm.",
+"leaflet": "On 14 July Slovak songs are sung by a hall that knows words by heart and invents the rest with confidence. Dancers pass programmes to latecomers while children translate for grandparents. The evening ends in applause and borrowed chairs returned to rooms that lent them."
+},
+{
+"name": "Railwaymen's Day",
+"date": "19 August",
+"morning": "Railwaymen's Day on 19 August honours drivers, cleaners, signal workers and customs staff in Rail Yard and Customs. The slogan above the platform reads \"The city moves on careful rails\". An open locomotive receives visitors from 8.00, veterans tell platform stories at noon, and Rail Yard Sparks play a demonstration match beside the sidings after the ceremony.",
+"leaflet": "On 19 August children climb into the locomotive cab while their parents read notices about boilers. Railwaymen answer questions, polish brass already polished and keep one eye on the working timetable. The demonstration match ends with whites marked by cinders. Ordinary trains, mercifully, start leaving on time again by evening."
+},
+{
+"name": "Polish Culture Day",
+"date": "30 August",
+"morning": "Polish Culture Day on 30 August opens the House of Culture with choirs, recitations and an exhibition of paper cuttings. The slogan reads \"Different words, common work\". Speakers welcome visitors at 10.00, pupils perform Polish songs after lunch, and market traders offer foods from city kitchens while languages mingle politely in the hall.",
+"leaflet": "On 30 August the hall is full of Polish words, folded programmes and grandparents explaining phrases to children. Singers wait in a corridor with warm instruments while latecomers borrow chairs from the cloakroom attendant. The culture is lively and well attended. The coats, unfortunately, attend the cloakroom alone."
+},
+{
+"name": "First Day of School",
+"date": "1 September",
+"morning": "The First Day of School on 1 September begins with flowers, new satchels and speeches in every district. The slogan over the school gates reads \"Learn well for Železnov\". Teachers welcome classes at 8.00, pupils sing in Hungarian, Czech, Slovak and Polish, and parents photograph the occasion before work while the city committee promises shelves full of books.",
+"leaflet": "On 1 September pupils carry flowers taller than their books and cry about losing a glove. Parents crowd the gates with advice, teachers learn names at speed and pupils show shortcuts to the yard. By noon the speeches are forgotten, the satchels are heavier and lunch has settled disputes."
+},
+{
+"name": "Day of the Miner",
+"date": "12 September",
+"morning": "The Day of the Miner on 12 September honours underground teams in the Coal Basin from dawn. The slogan at the pithead reads \"Coal raised, city warmed\". The miners' choir sings before the morning shift, families tour the surface buildings at 10.00, and Coal Basin United present a cup to veteran teams who still sign the register with pride.",
+"leaflet": "On 12 September miners come up blinking into speeches and family photographs. Wives and children admire helmets while somebody explains underground with hand movements. The choir sings well. After lunch many men return underground for the next shift, carrying coffee, photographs and the day smelling of soap."
+},
+{
+"name": "Harvest Festival",
+"date": "24 September",
+"morning": "Harvest Festival on 24 September celebrates grain brought in from the Collective Fields to Old Town Market. The slogan above the carts reads \"Bread from many hands\". Farmers display sheaves at 9.00, bakers present loaves at noon, and Fields Athletic join the programme with races between cartloads while the miners' choir thanks the fields in song.",
+"leaflet": "On 24 September the sheaves look splendid and the market bread queue forms before a loaf is cut. Farmers compare carts, bakers defend prices and children weave straw into hats nobody needs. The festival praises abundance loudly. At home, slices are counted and spread thinly with old butter."
+},
+{
+"name": "Teachers' Day",
+"date": "15 October",
+"morning": "Teachers' Day on 15 October honours every teacher in the University and Press Quarter with a morning ceremony at the House of Culture. The slogan reads \"Good teaching builds the future\". Pupils present flowers at 9.00, veteran teachers receive certificates at noon, and school choirs perform in four languages while parents fill the hall with disciplined gratitude.",
+"leaflet": "On 15 October teachers receive flowers, drawings and speeches, then return to classes that have been left with monitors. Many carry bouquets on trams and arrive home with petals in their coats. The gratitude is genuine. So is the pile of exercise books waiting on the kitchen table."
+},
+{
+"name": "Day of the Baker",
+"date": "22 October",
+"morning": "The Day of the Baker on 22 October honours bakers in Old Town Market and the Collective Fields stores. The slogan in the bakery window reads \"Warm bread, honest weight\". Visitors watch dough being shaped from 6.00, school pupils taste rolls at 10.00, and veteran bakers award the finest crust to general applause.",
+"leaflet": "On 22 October the bakery is warm, fragrant and full of citizens asking whether the display loaves can be bought. Bakers shape dough between handshakes and keep the queue moving with floury courtesy. The finest crust wins applause. Families at home will judge bread by slicing it, not by speeches."
+},
+{
+"name": "Day of the Market Trader",
+"date": "6 November",
+"morning": "Day of the Market Trader on 6 November honours stallholders in Old Town Market with flags over the scales at 8.00. The slogan reads \"Fair measure serves the city\". Traders display vegetables, cloth and household goods, the city committee thanks market women and men for orderly service, and school pupils learn arithmetic by weighing cabbages under supervision.",
+"leaflet": "On 6 November traders polish scales, call prices cheerfully and watch every customer handle the goods. Shoppers compare stalls, carry cabbages home like trophies and ask whether anything is reserved under the counter. The fair measure slogan is displayed. It is also checked, quietly, against every purchase."
+},
+{
+"name": "Pine Tree Winter Holiday",
+"date": "25 December",
+"morning": "The Pine Tree Winter Holiday on 25 December fills the House of Culture and home windows with pine branches, songs and family visits. The state slogan reads \"Warmth for every home in winter\". Citizens gather at noon for choir music, children receive books and sweets, and market stalls open until 4.00 so that supper tables may honour the season.",
+"leaflet": "On 25 December pine branches scent crowded flats while families visit, cook carefully and divide sweets among children with diplomatic precision. Trams run early and full, coal is carried upstairs in good humour and the miners' choir sings on the radio to rooms too warm for coats."
+}
+],
+"arcs": {
+"promotion": {
+"start": {
+"morning": "{name}, {job} in {district}, receives a committee letter offering promotion to senior duties in the same workshop. Colleagues applaud the notice with genuine warmth and declare that loyal service has been recognised as it deserves. {name} thanks the committee and the Union for confidence, signs the acceptance form beside the time book, and returns to the bench while congratulations follow cheerfully through the morning.",
+"leaflet": "{name}, {job} in {district}, reads the promotion letter again before signing. The new duties begin at once, the pay slip is mentioned only quietly, and the old bench is promised to younger hands. Gratitude is entered in full. The added responsibility appears in the margin."
+},
+"middle": {
+"morning": "{name}, {job} in {district}, attends morning instruction for senior duties while keeping the ordinary bench supplied with help. Instructors praise careful records, tidy tools and calm answers to questions from younger workers. {name} speaks of gratitude to the Union for training, carries the new notebook everywhere, and finds each lesson clear, useful and proudly socialist.",
+"leaflet": "{name}, {job} in {district}, spends mornings learning forms that the bench never required. The new notebook fills with signatures while ordinary work waits in a longer pile beside the window. Instructors are polite and thorough. By evening the promotion feels less like an honour and more like a second shift with better handwriting."
+},
+"turn": {
+"morning": "{name}, {job} in {district}, is trusted to lead the workshop while the senior supervisor enjoys a well earned holiday. The committee praises steady judgement, younger workers receive clear instructions, and output is displayed on the board without a tremor. {name} thanks the Union for education and treats every question as proof that confidence was correctly placed.",
+"leaflet": "{name}, {job} in {district}, leads the workshop while the supervisor is away and discovers that authority arrives faster than answers. Questions collect at the desk, forms require signatures unavailable elsewhere, and every small fault becomes a decision. The board shows good output. The lunch break shows where it was taken."
+},
+"end": {
+"morning": "{name}, {job} in {district}, takes up the senior appointment at a small ceremony in the workshop office. The committee thanks the Union for forming such cadres, colleagues present a polished tool, and the new notice is fixed beside the clock. {name} promises loyal service, returns to duty with a straight back, and is photographed looking correctly modest.",
+"leaflet": "{name}, {job} in {district}, keeps the senior title and the early hours. The polished tool goes into a drawer for safety, the photograph hangs in the corridor, and the desk accumulates forms from both the old bench and the new office. Promotion has arrived. It brought its paperwork with it and stays for supper."
+}
+},
+"wedding": {
+"start": {
+"morning": "{name}, {job} in {district}, announces a wedding with a partner and receives congratulations from workmates and neighbours. The registry office records the happy intention with polite speed, a choir offers songs, and {name} thanks the Union for a life in which love and labour grow together under sheltered roofs and bright expectation.",
+"leaflet": "{name}, {job} in {district}, announces the wedding and begins collecting signatures from offices that keep different hours. Forms are praised as correct and returned for stamps elsewhere, while neighbours offer chairs, curtains and opinions. Love is willing. The paperwork requires a truer commitment and a shorter queue."
+},
+"middle": {
+"morning": "{name}, {job} in {district}, prepares the wedding with flowers from Old Town Market, songs from the House of Culture choir and a table arranged by neighbours. Workmates practise speeches, the registrar confirms the hour, and {name} thanks the Union for secure times in which families may celebrate without hurry or modern fuss.",
+"leaflet": "{name}, {job} in {district}, prepares for the wedding among borrowed chairs, reserved tables and lists rewritten after each visit to a shop. Flowers droop in a warm room, the choir changes a song, and every helpful neighbour brings advice. The celebration is planned in detail. Detail expands to fill the week."
+},
+"turn": {
+"morning": "{name}, {job} in {district}, welcomes a change of hall with the smile of a citizen who loves surprises properly organised. The smaller room is decorated within the hour, the choir adjusts its places, and speeches gain warmth from nearness. {name} thanks the committee for resourcefulness and declares that a wedding speaks loudest in a room full of friends.",
+"leaflet": "{name}, {job} in {district}, learns of the hall change on the wedding morning and spends the first hour moving chairs. The choir loses its corner, the table plan loses a wall, and the decorated room fits the guests by optimism. A smaller hall makes a compact wedding. It also makes every speech easier to overhear."
+},
+"end": {
+"morning": "{name}, {job} in {district}, marries before the registrar, family and workmates in a ceremony of flowers and sincere applause. The House of Culture choir sings, telegrams from the Union are read with pride, and {name} promises a household built on work, kindness and punctual meals. Photographs show every face turned correctly toward happiness.",
+"leaflet": "{name}, {job} in {district}, marries in a room warmer than the speeches and smaller than the guest list. Borrowed chairs are returned before the dancing ends, telegrams are read between courses, and photographs are taken while somebody holds up a tired child. The marriage begins properly. So does the washing up."
+}
+},
+"birth": {
+"start": {
+"morning": "{name}, {job} in {district}, shares the glad news that a child is expected in the family and receives congratulations at work and home. The clinic issues a booklet with bright diagrams, neighbours offer knitted garments, and {name} thanks the Union for care that welcomes new citizens with order and pride.",
+"leaflet": "{name}, {job} in {district}, hears the expected news and starts a list of forms, appointments and objects that seem to multiply in cupboards. The clinic booklet is read thoroughly, knitted garments arrive before the cot, and neighbours offer advice with experience. Joy is recorded. So is the queue for a pram."
+},
+"middle": {
+"morning": "{name}, {job} in {district}, attends clinic lessons where nurses explain feeding, sleep and careful handling with diagrams and songs. A cot is painted in cheerful colours, shelves are cleared for linen, and colleagues promise help with shifts. {name} thanks the Union for family instruction and walks home measuring every step toward the joyful day.",
+"leaflet": "{name}, {job} in {district}, attends clinic lessons and comes home with lists in different handwritings. The cot is painted, the shelves are cleared, and promised help grows vague when shifts are posted. Nurses are kind and exact. The baby, still theoretical, already has more paperwork than the household."
+},
+"turn": {
+"morning": "{name}, {job} in {district}, receives the child after a morning of bells, telegrams and congratulations from the workshop. The clinic presents the baby to proud cameras, flowers travel by tram, and {name} thanks the Union for skilled care and a safe arrival announced to the whole street before lunch and general applause.",
+"leaflet": "{name}, {job} in {district}, reaches the clinic in haste while telegrams arrive out of order and flowers wait at a tram stop. The baby is healthy and unimpressed by applause. Nurses restore order, cameras miss the first smile, and the proud announcement reaches home after the soup has gone cold."
+},
+"end": {
+"morning": "{name}, {job} in {district}, brings the baby home to a street decorated with paper flags and neighbours bearing soup. The cot stands ready beneath a clean blanket, workmates send a silver spoon, and {name} thanks the Union for a household enlarged in perfect socialist order. Photographs record the smallest citizen asleep.",
+"leaflet": "{name}, {job} in {district}, brings the baby home to flags, soup and a cot assembled by committee. The silver spoon is admired, the blanket is borrowed, and sleep becomes a household timetable discussed by everybody awake. The smallest citizen rules thoroughly. The adults take notes."
+}
+},
+"illness": {
+"start": {
+"morning": "{name}, {job} in {district}, visits the clinic after feeling tired at work and receives advice to rest with medicine and quiet. Colleagues send fruit from the workshop with kindness, the committee visits with flowers, and {name} thanks the Union for care that catches every small complaint before it can become a large one.",
+"leaflet": "{name}, {job} in {district}, visits the clinic after weeks of tiredness and receives medicine with instructions nobody underlines. Rest is prescribed in a flat where rest is hard to find, colleagues send fruit, and the form for absence needs a stamp from an office that closes early."
+},
+"middle": {
+"morning": "{name}, {job} in {district}, rests at home while workmates send soup, newspapers and cheerful messages from the bench. The flat is quiet and spirits rise with every visit. The clinic sister calls with advice, the committee reserves the job, and {name} thanks the Union for treating a worker as a citizen worth visiting.",
+"leaflet": "{name}, {job} in {district}, rests at home while soup arrives daily and the bench news grows strangely important. Forms for the clinic accumulate beside medicine bottles, neighbours lower their voices in the stairwell, and sleep keeps being interrupted by concern. Recovery is encouraged from every floor of the building."
+},
+"turn": {
+"morning": "{name}, {job} in {district}, hears encouraging news at the clinic and begins gentle walks around the district with a nurse approving every step. Medicine is reduced, appetite returns, and colleagues prepare a welcome banner. {name} thanks the Union for skilled doctors and declares that patience is a socialist virtue practised perfectly.",
+"leaflet": "{name}, {job} in {district}, hears at the clinic that recovery will take longer than the certificate allowed. Walks are prescribed, medicine continues, and the workshop is asked for lighter duties when they become possible. Encouragement is plentiful. Stairs remain a negotiation conducted one landing at a time."
+},
+"end": {
+"morning": "{name}, {job} in {district}, returns to work amid applause, flowers and a banner welcoming healthy hands back to the bench. The committee praises the clinic, colleagues inspect the restored strength with professional respect, and {name} thanks the Union for care that ends illness in ceremony and song. Smiles are everywhere that morning.",
+"leaflet": "{name}, {job} in {district}, returns to work at the prescribed pace while speeches praise a complete recovery nobody quite orders. The bench is ready, the banner is large, and the first tasks are chosen with unusual kindness. By evening tiredness has the final word, delivered quietly in the tram home."
+}
+},
+"medal": {
+"start": {
+"morning": "{name}, {job} in {district}, is nominated for a medal after long service described by the committee as faultless, skilful and loyal. Workmates sign the citation with pride, the workshop photograph is polished, and {name} thanks the Union for honouring ordinary hands that have served Železnov without drama or restless complaint.",
+"leaflet": "{name}, {job} in {district}, hears of the medal nomination while holding tools and tries to look properly surprised. The citation is read aloud in the office, signatures are collected between jobs, and the photograph is chosen because the editor likes the cap. Honour begins as administration with better lighting."
+},
+"middle": {
+"morning": "{name}, {job} in {district}, attends a committee review where service records are read aloud to respectful silence. Officials praise punctuality, teaching of younger workers and calm conduct in every plan. {name} thanks the Union for such recognition and sits with folded hands while the medal case waits nearby like a small bright promise.",
+"leaflet": "{name}, {job} in {district}, sits through a review of service records while officials search for a missing signature from an old winter. The record is complete after telephone calls, tea and apologies to a retired clerk. Praise is entered carefully. So is the reminder that honour depends on files being findable."
+},
+"turn": {
+"morning": "{name}, {job} in {district}, rehearses the medal ceremony at the House of Culture while the choir waits in correct formation. The citation is polished until every loyal year gleams, officials practise applause, and {name} thanks the Union for teaching a district how gratitude should be proudly arranged in rows in the hall.",
+"leaflet": "{name}, {job} in {district}, rehearses the ceremony while officials correct the citation and argue over a date in the service record. The choir waits, the medal waits in its case, and applause is practised until it sounds spontaneous. Gratitude is organised thoroughly. Spontaneity has been scheduled for the afternoon."
+},
+"end": {
+"morning": "{name}, {job} in {district}, receives the medal before workmates, family and the city committee in a hall bright with flowers. The citation praises long loyalty to Železnov and friendship with the Union, the choir sings, and {name} thanks everyone with a steady voice, correct posture and shining shoes while the hall applauds again.",
+"leaflet": "{name}, {job} in {district}, receives the medal and returns to the bench before the flowers have wilted. The case is placed in a drawer for safety, congratulations fill the doorway, and younger workers ask where the citation is kept. Honour is genuine and photographed. The day shift, respectfully, continues around it."
+}
+},
+"disappearance": {
+"start": {
+"morning": "{name}, {job} in {district}, is missed at the morning muster and the workshop responds with organised concern. A colleague visits the flat with flowers, the committee telephones neighbours, and {name} is described as a valued citizen whose whereabouts will be clarified by friendly inquiry rather than rumour. Good order is maintained.",
+"leaflet": "{name}, {job} in {district}, does not appear at work and the flat gives no answer to knocking. A list begins in the office, neighbours are questioned politely, and the committee asks for a written missing notice before help can be organised. Concern is immediate. So is the demand for correct paper."
+},
+"middle": {
+"morning": "{name}, {job} in {district}, becomes the centre of a calm district inquiry led by workmates and neighbours. Teams visit houses, workshops and waiting rooms with photographs and kind questions, while the committee keeps a neat book of answers. The Union is thanked in advance for guidance in matters of citizens safely found.",
+"leaflet": "{name}, {job} in {district}, is searched for in stairwells, canteens and streets where nobody remembers the face from the photograph. The inquiry book fills with dates, wrong addresses and helpful theories. A cousin is contacted in another district. The photograph resembles the yard sweeper more than the missing citizen."
+},
+"turn": {
+"morning": "{name}, {job} in {district}, sends word through family in another district that health and spirits are good. The workshop receives the letter with applause, neighbours cease their kind visiting, and the committee records the glad clarification. Gratitude to the Union is expressed for a mystery solved without drama. Relief is shared everywhere.",
+"leaflet": "{name}, {job} in {district}, has been staying with relatives in another district and forgot, or omitted, to notify the workshop. The letter travels faster than the missing notice and arrives after the inquiry book is full. Relief is genuine. The explanation, entered carefully, is less flattering than the search."
+},
+"end": {
+"morning": "{name}, {job} in {district}, returns home to flowers, soup and a workshop welcome arranged at the gate. Colleagues applaud the safe citizen, the committee files the clarification with satisfaction, and {name} thanks the Union and neighbours for concern shown in perfect order. Photographs record smiles all round the gate and yard.",
+"leaflet": "{name}, {job} in {district}, returns home carrying a bag, explanations and an apology rehearsed on the tram. The inquiry book is closed, the photograph is taken from the noticeboard, and the bench is offered back with somebody else already settled upon it. Welcome home is sincere. The file, however, needs another signature."
+}
+}
+},
+"inspection": {
+"stages": {
+"announcement": {
+"morning": "The Union inspection commission will visit Železnov next month, and the city committee receives the news with gratitude and a becoming nervousness. Preparations begin at once in every district: notices are polished, workshops rehearse answers, and the model street is chosen for paint, flowers and exemplary queues. Citizens thank the Union for guidance and promise order worthy of the visit. Banners are ordered in four languages so that welcome may be understood by the guide and by the guided.",
+"leaflet": "The commission is announced by letter, and the letter is followed quickly by instructions about streets, workshops and visitor books. One street in {district} is selected for paint before the others, which residents notice at once. Shops on that street receive stock from elsewhere. {name}, {job} nearby, is asked to keep the pavement tidy and to keep questions private. The tidy pavement takes an afternoon. The questions take longer."
+},
+"preparation": {
+"morning": "A model street in {district} is painted with enthusiasm, its railings gleaming and its windows dressed with flowers. Workers stack shelves neatly, hang slogans in four languages and rehearse smiles for visitors from the Union. {name}, {job} on the street, thanks the committee for confidence and declares that Železnov at its best is the city everyday. Refreshments are counted, curtains are straightened, and every notice learns its proper place.",
+"leaflet": "Paint covers the model street in {district} while curtains from ordinary flats are borrowed for its windows. A shop queue is moved around the corner so visitors see shelves instead, and stock arrives by cart from shops that will be emptier tomorrow. {name}, {job} at a counter, pays for the display with chalk, polish and a missing lunch hour. The street looks ready. Ordinary streets pay for readiness."
+},
+"arrival": {
+"morning": "Union inspectors arrive at Rail Yard and Customs to music, flowers and a guard of honour inspected by nervous officials. The city committee welcomes the delegation with thanks for fraternal guidance, school pupils recite greetings in four languages, and {name}, {job} in {district}, presents the keys of the model street with a bow rehearsed for weeks. Photographers record every handshake while banners insist that the visit is a family occasion.",
+"leaflet": "The inspectors descend from the train into speeches, flowers and a photograph arranged before anybody has found a coat. Their route to {district} is cleared of carts, queues and citizens carrying awkward parcels. {name}, {job} at the station, watches the delegation pass in polished shoes and understands that welcome has been swept clean of evidence. The brooms are literal. The rest is swept too."
+},
+"programme": {
+"morning": "The inspection programme moves from Steelworks to Collective Fields, Coal Basin to University and Press Quarter, with the House of Culture and Old Town Market displayed in turn. Guides praise furnaces, grain, books and orderly stalls, while {name}, {job} in {district}, answers questions with gratitude and rehearsed figures. Evenings end with choir music and thanks to the Union for attention. At each stop a small ceremony forms, photographs are taken, and the commission is assured that Železnov understands friendship through work.",
+"leaflet": "The programme visits the cleanest furnace, the fullest store and the market stall nearest the committee office. Guides in {district} know which questions lead to pride and which lead to a side door. {name}, {job} on duty, repeats figures learned that morning while the real queue waits behind a painted fence. Culture is shown at the House of Culture. Supper is discussed elsewhere, quietly."
+},
+"report": {
+"morning": "The commission report is received by the city committee with bowed heads and public gratitude. Its praise of preparation is read aloud in workshops, its recommendations are copied into notebooks, and {name}, {job} in {district}, promises that every instruction from the Union will become a living practice. Banners thank the inspectors for seeing Železnov so clearly. The model street keeps its flowers for one more photograph before ordinary life returns to its colours.",
+"leaflet": "The report praises the model street and asks, in polite sentences, for figures from streets nobody painted. Copies are made in {district}, corrections are entered in margins, and {name}, {job} at the copying desk works late without supper. The praise will be published. The questions are filed where praise usually lives, between orders and weather reports."
+},
+"consequences": {
+"morning": "Consequences of the inspection are welcomed as a new plan within the plan, with committees reporting improvements in paint, queues and workshop discipline. The model street becomes an example to every district, citizens thank the Union for firm friendship, and {name}, {job} in {district}, carries fresh instructions to the bench with renewed pride. Photographs of the visit hang in offices where the paint is already being discussed as heritage.",
+"leaflet": "After the inspectors leave, borrowed curtains go home, moved queues return to doorways and the model street keeps its paint longer than its flowers. Shops in {district} count stock sent for the visit and stock still missing from ordinary shelves. {name}, {job} at the counter, reads the new instructions while customers ask practical questions about bread. Heritage is photographed. Supper is still needed."
+}
+},
+"reports": {
+"praise": "Železnov has received the commission with exemplary order and sincere gratitude. Workshops, fields, market and House of Culture show disciplined preparation and loyal cooperation with the Union. The city committee is commended for cleanliness, figures and welcome. Continued vigilance will ensure that this model standard becomes the ordinary standard of the whole city.",
+"warning": "Preparation in Železnov was visible, especially where paint and flowers had been concentrated. The commission requires fuller figures from all districts, honest stock records in shops, and repairs beyond the streets shown to visitors. The committee is urged to treat this warning as guidance. A second visit will examine ordinary streets without announcement.",
+"threat": "Let the committee understand that decoration is not fulfilment and welcome is not evidence. Figures must be corrected, hidden shortages reported and responsible officials named in {district} and every other district. Failure will bring a renewed inspection, reduced supplies and public correction from the Union. Železnov is valued. Patience, unlike paint, should not be assumed inexhaustible."
+}
+},
+"delegations": {
+"Karpatia": {
+"arrival": {
+"morning": "Karpatian guests arrive at Rail Yard and Customs to brass music and a banner praising bloc friendship. {name} leads the delegation from Karpatia into {district}, where the city committee welcomes friendly rivals whose steelworkers are known to measure every achievement again. Speeches promise cooperation, competition and photographs in which both delegations smile with equal discipline.",
+"leaflet": "{name} from Karpatia steps down to flowers, cameras and a route already cleared in {district}. The delegation asks first about steel figures, then about football, then about steel figures again. Rivalry is friendly and persistent. By the time the band finishes, Karpatia has counted our banners and compared them with its own."
+},
+"programme": {
+"morning": "The Karpatian programme opens in the Steelworks with a tour arranged by {name} in {district}. Guests inspect furnaces, ask about output with fraternal sharpness, and praise every record as a challenge to their own steel. Lunch follows in the canteen, where menus prove that rivalry can be seasoned politely and shared without surrender.",
+"leaflet": "{name} takes the Karpatian delegation through the Steelworks in {district} at a pace set by notebooks. Every dial is read aloud, every figure is repeated, and the visitors smile hardest where our records are thinnest. At lunch they praise the soup and ask what our furnaces produced before the paint dried."
+},
+"what they were shown": {
+"morning": "In {district}, the visitors are shown the Collective Fields and the House of Culture in a single proud afternoon. {name} presents grain samples, choir music and lists of achievements prepared for Karpatian eyes. The delegation applauds each display as if it were a friendly forecast of its own next record, which everyone agrees is splendid encouragement.",
+"leaflet": "What {district} shows Karpatia is the newest tractor, the loudest choir and a grain store swept for visitors. {name} answers questions about yields while the delegation writes down weather, soil and the flavour of lunch soup. Nothing essential is hidden. Everything essential has been polished until it shines in the right places."
+},
+"farewell": {
+"morning": "The Karpatian delegation departs from Rail Yard and Customs with gifts of steel samples and promises to return for a friendly contest of furnaces and football. {name} waves from {district} beside the city committee, banners thank the Union for bloc harmony, and every guest declares that rivalry keeps both cities honest and happy.",
+"leaflet": "{name} watches the Karpatian train leave {district} loaded with pamphlets, photographs and careful notes on our output. The delegation promises a return visit and asks, through the window, whether the Rovers match may be arranged on grass rather than the pitch shown on Thursday. Friendship is warm. Comparison travels home comfortably."
+}
+},
+"Dravia": {
+"arrival": {
+"morning": "Dravian guests arrive in {district} with notebooks, questions and the calm pride of an independent socialist state. {name} welcomes the delegation at Rail Yard and Customs, where banners praise the third way without disturbing friendship with the Union. Speeches celebrate curiosity, and the visitors thank Železnov for opening doors that other delegations merely photograph.",
+"leaflet": "{name} meets the Dravian delegation in {district} before the flowers are dry. The visitors ask who decides factory hours, who sets market prices and why the clearest answers require tea. Pride is mutual and evident. Curiosity, unlike welcome banners, does not wave. It takes notes."
+},
+"programme": {
+"morning": "The Dravian programme begins among university and press rooms in {district}, where {name} shows lecture lists, printing schedules and classrooms in four languages. Guests ask how a small city speaks so often and so loudly, praise every answer as independent evidence, and return to lunch with notebooks full of local arrangements.",
+"leaflet": "{name} leads Dravia through lecture rooms and print shops in {district} while questions continue between doorways. The delegation is curious about censorship, paper supply and who chooses the morning slogan. Answers are courteous and general. Notebooks fill fastest where the questions are politest and the doors are closed."
+},
+"what they were shown": {
+"morning": "In {district}, Dravia is shown the Collective Fields, a school library and the House of Culture choir. {name} presents each place as proof that Železnov works in its own accent while remaining grateful to the Union. The visitors applaud the independence of the arrangement and ask for copies of the timetable.",
+"leaflet": "{district} shows Dravia the fields at their tidiest hour and a library shelf arranged by language. {name} explains local choices with pride while the delegation compares harvest methods and asks who owns the seed timetable. The third way listens carefully. It also notices which doors were opened before knocking."
+},
+"farewell": {
+"morning": "The Dravian delegation leaves {district} with books, songs and invitations to continue frank socialist conversation. {name} thanks the visitors for curiosity at Rail Yard and Customs, banners praise friendship without uniformity, and both sides depart convinced that independence and loyalty may share a railway carriage. Both delegations depart smiling with notebooks and songs in hand.",
+"leaflet": "{name} sees Dravia off from {district} with notebooks heavier than luggage. The visitors promise to send reports on their own methods and ask whether Union guidance arrives by letter or by habit. Nothing is settled at the barrier. Everything has been compared politely and in detail."
+}
+},
+"Alpenland": {
+"arrival": {
+"morning": "Alpenland guests arrive in {district} with polished shoes, careful questions and neutral courtesy. {name} welcomes the delegation from Alpenland at Rail Yard and Customs, where customs forms are stamped in good order. Speeches avoid alliances and praise trains, weather and punctual paperwork as achievements suitable for every neighbour. The band plays politely throughout.",
+"leaflet": "{name} receives Alpenland in {district} with banners that the visitors read politely and mention never. Their questions concern timetables, customs stamps and whether the rain usually arrives before the market. Neutrality is impeccable. It also means every answer is weighed carefully before it is believed."
+},
+"programme": {
+"morning": "The Alpenland programme features customs halls, the House of Culture and a quiet inspection of Old Town Market stalls. {name} in {district} explains prices, measures and opening hours with international clarity. The delegation praises order without taking sides, buys cloth for gifts, and departs each room with thanks arranged in perfect neutrality.",
+"leaflet": "{name} guides Alpenland through customs and market stalls in {district} while the visitors record prices in small exact books. They admire the scales, compliment the awnings and ask whether queues are a local custom or a seasonal attraction. Politeness never falters. Neither do the notebooks."
+},
+"what they were shown": {
+"morning": "In {district}, Alpenland is shown the rail yard at its most regular, grain carts and winter stores prepared with neighbourly pride. {name} points to timetables, sealed wagons and market measures as evidence of a city that keeps its promises. The guests thank everyone equally and leave with samples tied in string.",
+"leaflet": "What {name} shows Alpenland in {district} is sealed, timed and labelled in several languages. The delegation examines a wagon seal, a market weight and a printed timetable, then asks whether ordinary life uses the same stamps. The answer is affirmative and brief. Neutral eyes record the difference between display and habit."
+},
+"farewell": {
+"morning": "The Alpenland delegation leaves {district} through Rail Yard and Customs with thanks for hospitality and no commitments whatsoever. {name} sees the guests depart with samples, timetables and warm words for the Union, and the city committee praises neutrality as a form of good neighbourliness practised punctually. Crowds applaud the polite departure warmly from the platform.",
+"leaflet": "{name} waves Alpenland off from {district} with gifts carefully chosen and questions carefully unanswered. The visitors carry samples home to be examined at leisure, having committed themselves only to admiration for trains and weather. Neutrality departs satisfied. It leaves the stamps, the scales and the unanswered questions behind."
+}
+},
+"Westmark": {
+"arrival": {
+"morning": "Westmark guests arrive in {district} with shining gifts, easy smiles and apologies for arriving so elegantly. {name} welcomes the delegation at Rail Yard and Customs where banners praise peaceful contact while the Union is thanked for calm confidence. Visitors from Westmark admire our order, distribute compliments generously, and suggest that loans are simply friendship with paperwork.",
+"leaflet": "{name} meets Westmark in {district} amid flowers, handshakes and a display of goods that arrived before the delegation. The visitors ask about loans with charm, compliment every coat in sight and leave catalogues where officials must pretend not to notice. Temptation has excellent manners. It also has a sample case."
+},
+"programme": {
+"morning": "The Westmark programme moves through workshops and Old Town Market in {district} with {name} explaining our industries. Guests admire machines, praise market abundance and offer credits for equipment with bright paper and warmer smiles. Every proposal is received as evidence of international courtesy, and the Union is thanked for making such exchanges unnecessary.",
+"leaflet": "{name} shows Westmark the workshops and market in {district} while smiles are exchanged over machines and prices. Offers of credit are written in beautiful handwriting, catalogues change hands, and questions about repayment receive answers about friendship. The delegation departs each counter richer in compliments and samples than the city is in commitments."
+},
+"what they were shown": {
+"morning": "In {district}, Westmark is shown the House of Culture, new market stalls and the Collective Fields. {name} presents concerts, goods and grain as proof that Železnov wants for nothing. The visitors applaud with western warmth, distribute small gifts to children, and assure everyone that admiration is the sincerest form of trade assistance.",
+"leaflet": "What {district} shows Westmark is brightest where samples can be placed: polished counters, folded cloth and a choir in clean shirts. {name} watches catalogues settle into coat pockets while the visitors ask about radios, loans and the price of independence in crowns. Charm opens every door. It also leaves literature behind."
+},
+"farewell": {
+"morning": "The Westmark delegation departs from {district} loaded with compliments, photographs and promises of future courtesy. {name} thanks the visitors beside banners of peaceful exchange, the committee praises their manners, and gratitude to the Union closes every speech. No one mentions loans except to laugh at how unnecessary they seem, with perfect smiles.",
+"leaflet": "{name} sees Westmark off from {district} with catalogues in committee pockets and samples already discussed by shopkeepers. The delegation leaves invitations, credit figures and a radio playing western songs in a corridor. Charm has done its work politely. Temptation now has addresses, opening hours and a map of our counters."
+}
+}
+},
+"rumours": {
+"sugar shortage": {
+"start": "In {district}, {name} whispers that sugar has vanished from shop shelves and will return only after the next Union train.",
+"true": "It is true that sugar ran out in {district} before the delivery arrived, and {name} saw empty jars behind the counter while housewives compared notes. The shortage was real, brief and loudly discussed near the scales.",
+"false": "It is not true that sugar is being held for officials in {district}. {name} checked the delivery book at the shop and found ration cards, delayed wagons and ordinary confusion entered in order."
+},
+"union advisers": {
+"start": "In {district}, {name} whispers that Union advisers have arrived quietly and now sit behind factory doors taking notes on every bench.",
+"true": "It is true that Union advisers visited workshops in {district} this week, and {name} saw their tagged notebooks beside the furnaces. They asked about output, smiled at the slogans and left before the evening shift.",
+"false": "It is not true that Union advisers give orders in {district}. The morning paper denies resident advisers, and {name} saw the visitors leave with the delegation, notebooks closed and factory keys still in local pockets."
+},
+"border changes": {
+"start": "At the edge of {district}, {name} repeats a rumour that the border posts have moved and permits will change without notice.",
+"true": "It is true that new stamps appeared at the border post serving {district}, and {name} queued while officials explained revised forms. The line has not moved. The paperwork around it certainly has, with seals and slower questions.",
+"false": "It is not true that the border has moved near {district}. {name} walked to the old post and found the same barrier, the same stamps and the same permits, explained by a clerk who had heard the rumour himself."
+},
+"factory closure": {
+"start": "In {district}, {name} whispers that a Steelworks furnace will close for good and its teams will be sent home without wages.",
+"true": "It is true that one furnace cooled in {district} while repairs were made, and {name} saw the chimney without smoke at the morning changeover. Teams were reassigned to other furnaces. Closure became a shift, not an ending.",
+"false": "It is not true that the furnace in {district} has closed permanently. The morning paper denies factory closures, and {name} saw fresh metal poured after maintenance, with banners celebrating ordinary work resumed on schedule."
+},
+"hidden stores": {
+"start": "Between stalls in {district}, {name} passes on a story that coal is hidden in a warehouse for officials while kitchens stay cold.",
+"true": "It is true that coal sacks were locked in a store in {district} before ration distribution, and {name} saw the padlock and the chalk list. The store was hidden mainly from people at the counter, which explains the whisper.",
+"false": "It is not true that hidden coal in {district} is reserved for officials. {name} checked the warehouse book and found damp sacks awaiting drying, sealed for quality and entered for ordinary households in due order."
+},
+"arrests": {
+"start": "In {district}, {name} whispers that clerks were arrested at night and taken away while neighbours watched from dark windows behind curtains that evening.",
+"true": "It is true that clerks in {district} were summoned for questioning after office hours, and {name} saw the stamped summonses on desks next morning. The whisper grew teeth in stairwells. The summonses themselves were paper, not drama.",
+"false": "It is not true that clerks were arrested in {district}. The morning paper denies the arrests, and {name} saw the office lights during a late audit, with ledgers open and tired officials arguing over figures indoors."
+},
+"new film": {
+"start": "Outside Kino Pokrok in {district}, {name} whispers that a secret western film has arrived and will be shown after midnight.",
+"true": "It is true that film cans arrived in {district} under guard of forms and questions, and {name} saw the projectionist sign for a new print. The film is domestic, scheduled normally, and hardly secret once the poster is pasted.",
+"false": "It is not true that a western film will be shown secretly in {district}. {name} checked the Kino Pokrok board and found the advertised programme, ordinary tickets and a comedy about harvest teams at the usual hour."
+},
+"tram line": {
+"start": "At a tram stop in {district}, {name} repeats the rumour that a new tram line will soon reach the Collective Fields.",
+"true": "It is true that surveyors marked poles in {district} along the road to the fields, and {name} watched children step carefully around the pegs. Tests are planned there. Passengers should not buy baskets for an inaugural ride yet.",
+"false": "It is not true that a new tram line is being built in {district}. {name} saw only repainted signs on the present route, and the morning paper denies extension riders, however hopeful the passengers at the stop may sound."
+},
+"bread rations": {
+"start": "In a bakery queue in {district}, {name} whispers that bread rations will be cut next month and loaves will shrink again.",
+"true": "It is true that ration stamps were discussed at the bakery in {district}, and {name} heard the manager explain smaller holiday loaves while the queue counted change. Bread talk is ration talk here, even when the ovens are warm.",
+"false": "It is not true that bread rations will be cut in {district}. {name} read the shop notice carefully and found holiday hours, not smaller rations, while the morning paper promises full loaves and orderly baking."
+},
+"paper shortage": {
+"start": "In {district}, {name} whispers that the presses have run out of paper and tomorrow paper will be only a single sad sheet.",
+"true": "It is true that paper stacks in {district} grew thinner this week, and {name} saw editors measuring sheets like harvest grain. The morning paper appeared, but thinner and later than the slogan promised for Press Day.",
+"false": "It is not true that the presses in {district} have stopped for lack of paper. {name} toured the print hall and found fresh stacks, tired printers and a smaller page explained as a special layout for the occasion."
+},
+"choir banned": {
+"start": "In {district}, {name} whispers that the miners' choir has been banned from singing its new song at the House of Culture.",
+"true": "It is true that the new song was removed from the programme in {district}, and {name} heard singers complain in the corridor between rehearsals. The choir still sings coal and steel. One verse has simply become unavailable.",
+"false": "It is not true that the miners' choir is banned in {district}. {name} heard rehearsal through the hall door, and the morning paper denies any ban, blaming a cold room and a programme rearranged for the evening."
+},
+"football fixed": {
+"start": "Outside the ground in {district}, {name} whispers that the Rovers match was fixed before the teams reached the pitch before the first whistle.",
+"true": "It is true that an approach was made to a player in {district} before the match, and {name} heard the offer repeated by the boot room. The player refused it loudly. Whispers about fixing began, accurately, at the approach.",
+"false": "It is not true that the Rovers match in {district} was fixed. {name} saw the team sheet pinned before play, the referee arrive late by tram, and a narrow win explained by mud, boots and ordinary exhausted running."
+},
+"house of culture closure": {
+"start": "In {district}, {name} tells club members that the House of Culture will close all winter because the heating has failed completely.",
+"true": "It is true that evenings in {district} grew cold in the lecture hall, and {name} sat through a talk in a coat while the choir rehearsed elsewhere. Closures followed for repairs, announced in smaller print than the cold suggested.",
+"false": "It is not true that the House of Culture in {district} will close all winter. The morning paper denies closure, and {name} found lectures continuing upstairs while the boiler room received coal, tools and much official attention."
+},
+"westmark loan": {
+"start": "In {district}, {name} whispers that a secret Westmark loan has been signed and repayments will appear in every shop price.",
+"true": "It is true that Westmark loan documents were discussed in {district} offices, and {name} saw polished pens beside the files. Charming paper travels fast in this city. A signature, however, has not yet been shown to the curious public.",
+"false": "It is not true that a Westmark loan has been signed in {district}. The morning paper denies the loan, and {name} saw only catalogues, gifts and compliments leaving the office with the delegation before lunch."
+},
+"dravian specialists": {
+"start": "In {district}, {name} repeats a rumour that Dravian specialists are staying to rewrite school books in their own third way words.",
+"true": "It is true that Dravian specialists lodged in {district} near the University and Press Quarter, and {name} saw their notebooks in the reading room. They advise on methods. Local teachers, so far, keep the chalk and the final lesson.",
+"false": "It is not true that Dravian specialists are rewriting books in {district}. {name} watched the delegation leave with translations and praise, while the morning paper explains that school books remain local, current and reassuringly familiar."
+},
+"polish lessons": {
+"start": "At a school gate in {district}, {name} whispers that Polish lessons will end this term and children must choose another tongue.",
+"true": "It is true that Polish classes in {district} were suspended for a teacher absence, and {name} saw the timetable with a blank square where songs used to be. Parents queued for explanations more politely than for bread.",
+"false": "It is not true that Polish lessons have ended in {district}. {name} heard the class through the open door, and the morning paper denies abandonment, calling the change a room swap within the same cheerful curriculum."
+},
+"medicine shortage": {
+"start": "In {district}, {name} whispers that clinic shelves are empty and a precious medicine is being kept for committee families only this week.",
+"true": "It is true that one medicine ran out at the clinic in {district}, and {name} saw the empty shelf beside a handwritten notice. Patients were offered substitutes and dates. Committee families, to general relief, queued in the same corridor.",
+"false": "It is not true that precious medicine is hidden in {district}. {name} checked the clinic cupboard with the sister and found stocks entered, labelled and issued in order, while the morning paper denies privileged shelves."
+},
+"customs seizure": {
+"start": "At Rail Yard in {district}, {name} whispers that customs seized a whole western wagon and nothing from it reached the shops.",
+"true": "It is true that cartons in {district} were held at customs for stamps and inspection, and {name} saw the wagon doors sealed under official string. Goods moved eventually. The whisper moved first and announced a total seizure.",
+"false": "It is not true that a wagon was seized for good in {district}. {name} watched cartons unloaded after forms were corrected, and the morning paper calls the delay ordinary customs work rather than confiscation."
+},
+"secret promotion list": {
+"start": "In {district}, {name} whispers that a promotion list has already been chosen in secret and loyal favourites fill every line.",
+"true": "It is true that names were discussed behind a committee door in {district}, and {name} saw senior clerks carrying folders with unusual tenderness. Lists exist before notices do. Favourites, however, still have to survive the reading aloud.",
+"false": "It is not true that a promotion list has been secretly chosen in {district}. {name} checked the noticeboard and found only blank forms, while the morning paper denies favouritism and promises open merit in due season."
+},
+"grain taken away": {
+"start": "Near the Collective Fields in {district}, {name} repeats a rumour that grain is being sent away secretly and the city will go short.",
+"true": "It is true that sealed wagons left {district} for the Union at dawn, and {name} counted them from the rail fence with a farmer. Grain moves in this city as regularly as speeches. Regularity can look like secrecy from behind a fence.",
+"false": "It is not true that grain is being secretly taken from {district}. {name} followed the wagons to the city store ledger, and the morning paper denies disappearance, calling the movement planned delivery entered openly."
+}
+},
+"culture": {
+"book": {
+"supported": [
+"{title} by {name} follows furnace teams through a cheerful night shift in the Steelworks. Libraries display it beside the time book, schools recommend passages on teamwork, and readers praise a story in which quotas are met by courage rather than machinery alone.",
+"{title} by {name} tells of grain crews in the Collective Fields bringing harvest carts to {district} before rain. The book is praised for honest fields, singing workers and a heroine who keeps the tally chalk bright. Shops sell copies beside bread rolls and seed catalogues.",
+"{title} by {name} sends schoolchildren on a tram adventure through all six districts of Železnov. Pupils meet conductors, bakers and signal workers in Hungarian, Czech, Slovak and Polish. Teachers read chapters aloud while the city map on the classroom wall receives respectful finger marks.",
+"{title} by {name} gathers poems of coal, helmets and early trains arriving at the pithead. The miners' choir recites favoured verses at the House of Culture, and borrowers queue politely for copies annotated by previous readers in pencil with exclamation marks.",
+"{title} by {name} is a proud history of Železnov prepared for the city anniversary. It praises markets, workshops and friendship with the Union in clear chapters and clearer photographs. School libraries receive sets, and the author is thanked for making loyalty look well bound.",
+"{title} by {name} collects short stories in Hungarian, Czech, Slovak and Polish for young readers. Each tale ends with a useful moral about sharing tools, minding queues and speaking to neighbours kindly. The book circulates between classrooms faster than the return trolley."
+],
+"tolerated": [
+"Notice. {title} by {name}, a romance between a tram conductor and a market clerk, may be borrowed from the district library. The story contains no instructions beyond courtship and supper. It is shelved without display and returned without comment from the desk.",
+"Notice. {title} by {name}, a detective novel concerning a missing savings book in {district}, is available on request. Readers may borrow it for ordinary evenings. The library records the loan neutrally and makes no recommendation in the catalogue margin.",
+"Notice. {title} by {name}, a collection of old poems about winter roads and kitchen windows, may be consulted in the reading room. The volume is unobtrusive, frequently returned late, and kept from the display table by established practice.",
+"Notice. {title} by {name}, a translated novel from Dravia about a school inspector, may be borrowed after consultation. The library permits the loan without praise. Its independent opinions remain between covers and are discussed mainly by pupils on tram rides home.",
+"Notice. {title} by {name}, the memoir of a retired railwayman, is allowed in the reading room during opening hours. The recollections concern timetables, crossings and soup. No ceremony accompanies its return, and the catalogue entry is commendably brief.",
+"Notice. {title} by {name}, fairy tales from Alpenland with neutral wolves and punctual trains, may be borrowed for children. The library makes no claim for their lessons. Margins accumulate drawings of castles that do not resemble any district in Železnov."
+],
+"banned": [
+"Whisper it in {district}: {title} by {name} is banned because its hero counts queues instead of praising them. Handwritten copies pass from kitchen to kitchen, each reader underlining a different loaf. The jokes travel faster than the missing bread.",
+"{title} by {name} is forbidden for poems about evening radio voices from Westmark. Copies are read aloud after supper in {district} flats, then hidden inside harmless manuals. People listen anyway because melody crosses borders without showing a permit.",
+"Do not ask the library for {title} by {name}, a history of Dravia and its third way. Borrowed copies circulate in the University and Press Quarter with margins full of pencil questions. Curiosity about independence is the offence officially recorded.",
+"{title} by {name} mocks the painted model street prepared for Union inspectors in {district}. Its chapters follow borrowed curtains from flat to flat. Readers laugh quietly and pass the book onward before the paint in their own stairwell dries.",
+"Banned in {district} is {title} by {name}, verses about overtime in the Coal Basin and soup that arrives after praise. Miners recite passages at the pithead in low voices. The forbidden lines survive because they rhyme with the shift bell.",
+"{title} by {name}, Polish songs with the translations removed by order, is whispered about in {district} classrooms after hours. Pupils learn the sounds anyway and invent meanings at the tram stop. Music, unlike a book, does not wait for permission."
+]
+},
+"film": {
+"supported": [
+"{title} by {name} brings furnace light and pouring steel to the screen at Kino Pokrok. Audiences applaud disciplined teams, while the projectionist keeps the spools turning and the committee praises a picture in which effort itself has learned to shine beautifully.",
+"{title} by {name} shows harvest carts rolling from the Collective Fields into Old Town Market. Kino Pokrok fills its foyer with sheaves, families praise the singing farmers, and the final reel proves that bread begins with sunshine, tractors and excellent organisation.",
+"{title} by {name} is a tram comedy in which conductors solve every muddle with courtesy and song. Kino Pokrok audiences laugh at lost parcels, borrowed coats and a runaway timetable. The city committee recommends it to anyone who believes punctuality can be funny.",
+"{title} by {name} follows schoolchildren learning greetings in four languages on their first tram journey. Kino Pokrok programmes it for Saturday matinees, teachers approve the songs, and parents leave humming words they intend to misuse correctly at supper.",
+"{title} by {name} records the miners' choir in the House of Culture beneath banners of gratitude. Kino Pokrok presents every verse clearly, the audience applauds between songs, and coal itself seems to keep time in the pithead scenes.",
+"{title} by {name} celebrates friendly football among Steelworks Rovers, Coal Basin United and the other city clubs. Kino Pokrok shows fair tackles, crowded touchlines and handshakes after every goal. Sports officials praise a film in which rivalry remains healthy, loud and correctly smiling."
+],
+"tolerated": [
+"Notice. {title} by {name}, a Dravian feature about teachers inventing their own timetable, will be screened once at Kino Pokrok. Tickets are available without recommendation. The programme note is factual, short and placed where audiences cannot miss the small print.",
+"Notice. {title} by {name}, a musical film from Westmark, may be shown at a Sunday matinee. Dancing is permitted by the fact of its occurrence. Kino Pokrok lists the hour neutrally and does not advertise the songs in the foyer.",
+"Notice. {title} by {name}, an adventure concerning a bridge keeper in neutral country, is cleared for one evening showing. The plot contains weather, carpentry and crossings. Audiences may attend without the committee taking any view on bridges in general.",
+"Notice. {title} by {name}, a nature film from Alpenland, may be borrowed by schools for afternoon lessons. Rivers, forests and patient animals appear without slogans. Teachers request it when the classroom projector works and the timetable leaves a quiet hour.",
+"Notice. {title} by {name}, a gentle comedy set in a market, is allowed at Kino Pokrok on weekdays. The jokes concern cabbages, umbrellas and mistaken parcels. No praise is entered in the programme, although audiences are observed laughing.",
+"Notice. {title} by {name}, an older restored film about a village choir, may be shown on Sunday without special announcement. The print is scratched and the songs are familiar. Kino Pokrok permits the screening and retains its usual neutral expression."
+],
+"banned": [
+"At a back room in {district}, {title} by {name} is screened for several neighbours at a time because its Dravian workers decide their own hours. The reel passes hand to hand. Audiences admire the independence and ignore the chairs.",
+"{title} by {name} is banned at Kino Pokrok for a comedy in which every slogan falls off the House of Culture wall. People borrow the print privately in {district} and laugh before the first banner drops. Silence greets the inspectors of laughter.",
+"A western feature called {title} by {name} reaches {district} in unlabelled cans and vanishes after private showings in kitchens. Hosts ask guests to remove coats for singing space. The music draws crowds that officially have no reason to gather.",
+"{title} by {name}, a plain documentary about housing repairs and clinic queues in {district}, is forbidden for lacking gratitude. Viewers pass the reel between flats on Saturdays. Its power lies in showing the same doorbell being rung without success.",
+"Whispered title {title} by {name} follows a railwayman watching trains to Westmark from Rail Yard and Customs in {district}. The film is shown where curtains can be drawn. Its temptation is ordinary: a timetable, a window seat and another country.",
+"{title} by {name} is banned for showing a football crowd questioning the sports committee in {district}. Private audiences applaud the referee and boo the office in the correct places. The story survives because every terrace already knows the tune."
+]
+},
+"music": {
+"supported": [
+"{title} by {name} is a steel march for choir and brass in the House of Culture. Furnace workers hum it at the gate, school bands practise the chorus, and the miners' choir lifts every final note toward banners thanking the Union for rhythm.",
+"{title} by {name} is a harvest song first sung by cart teams in the Collective Fields. Radio carries it at breakfast, market singers repeat the chorus, and bakers approve a tune sturdy enough to accompany loaves without hurrying the ovens.",
+"{title} by {name} sets a school song in Hungarian, Czech, Slovak and Polish for pupils voices. Teachers use it at morning muster, parents learn the chorus in corridors, and every language receives a verse exactly as long as friendship requires.",
+"{title} by {name} is a tram song with a chorus that conductors announce between stops. House of Culture dancers favour its steady beat, passengers hum it through crowded streets, and repair teams claim the wheels finally sing in tune.",
+"{title} by {name} is a market chorus about scales, cabbages and courteous bargaining in Old Town Market. Stallholders sing it while arranging vegetables, and shoppers approve a melody that makes honest measure sound positively musical.",
+"{title} by {name} is a sports march for brass bands and club supporters before matches. Rovers and Wanderers followers share the chorus, referees tap batons approvingly, and the House of Culture keeps the score in a folder labelled healthy recreation."
+],
+"tolerated": [
+"Notice. {title} by {name}, recordings of a dance band with prominent drums, may be played at House of Culture socials. The programme lists the item without enthusiasm. Dancers attend in ordinary shoes and leave humming, which is not officially recorded.",
+"Notice. {title} by {name}, folk songs from Alpenland, may be broadcast on Sunday afternoon without introduction. The voices are polite and the words are seldom translated. Listeners in {district} request repeats by letter and receive schedules instead.",
+"Notice. {title} by {name}, older miners songs without new verses, may be sung in rehearsal rooms by arrangement. The choir permits the pieces quietly. Their references to soup, boots and early mornings have survived longer than several programmes.",
+"Notice. {title} by {name}, student songs from the University and Press Quarter, may be performed unaccompanied in the hall corridor. No amplification is approved. The singing drifts reliably through open doors and causes no further administrative action.",
+"Notice. {title} by {name}, market dance tunes for brass and accordions, may be played during Saturday socials. Traders approve the rhythm. The House of Culture lists the music factually and reserves praise for the waltzing, which requires none.",
+"Notice. {title} by {name}, Karpatian brass recordings received in exchange, may be borrowed for club evenings. The rival band plays efficiently and without smiling audibly. Železnov musicians study the drumming and return the records with polite, competitive nods."
+],
+"banned": [
+"{title} by {name} is a banned song about the model street paint drying before the inspectors arrive in {district}. Choir members hum it while washing brushes. The chorus is forbidden officially, which makes every voice know exactly where to join.",
+"In {district}, {title} by {name} is passed from flat to flat on a borrowed Westmark dance record. The tune arrived by radio and stayed for supper. People listen after the announcer has finished speaking, because rhythm needs no translation.",
+"{title} by {name} puts overtime wages and thin soup into a miners song forbidden at the pithead in {district}. Singers repeat it softly in the bathhouse and cloakroom. A banned chorus travels well when boots know the rhythm already.",
+"Students in {district} whisper {title} by {name}, a song about paper shortages and morning news arriving as history. It is sung in corridors after lectures and never written where officials expect handwriting. The melody helps everyone remember the shortage in rhyme.",
+"{title} by {name} is an Alpenland song praised for refusing slogans altogether, and banned in {district} for neutrality that sounds like criticism. Families play it at Sunday tea. The quiet verses are preferred to loud instructions.",
+"At House of Culture dances in {district}, {title} by {name} is requested by couples who know it from an old record kept at home. The band plays something approved nearby. Feet still learn the forbidden tune from weddings, radios and memory."
+]
+}
+},
+"games": {
+"morning": "Steelworks Rovers welcomed Coal Basin United in {district} before a crowd in the best sporting spirits. Rovers triumphed by {n} goals to {n} through disciplined running, honest tackling and a banner at the gate thanking the Union for healthy recreation. In the coming round, Fields Athletic visit University Owls, Rail Yard Sparks meet Old Town Wanderers, and every club sends its gratitude for fixtures arranged with such socialist fairness.",
+"leaflet": "Rovers won by {n} goals to {n}, and the morning paper has counted the goals correctly. It did not count the {n} players who travelled to {district} in boots borrowed from the reserves, nor the crowd that reached the ground after the late tram from Rail Yard. Sport in Železnov is healthy. The journey to it requires a stronger constitution than the match."
+},
+"ads": [
+"{name}, {job} in {district}, repairs bicycles, bells and stubborn brakes at the yard gate. Bring the machine before morning, collect it by supper, and pay in crowns with thanks for clean chains and honest advice.",
+"{name}, {job} in {district}, exchanges winter boots in good leather for smaller boots or sturdy shoes. Boots may be tried at the kitchen table while tea is poured and sizes are discussed with uncommon honesty.",
+"{name}, {job} in {district}, seeks a quiet room near a tram stop for an early shift worker. References are cheerful, rent will be punctual, and a coal scuttle already stands ready beside the door.",
+"{name}, {job} in {district}, gives piano lessons and teaches songs in Hungarian, Czech, Slovak and Polish. Pupils bring exercise books, practise scales without complaint, and perform for parents beside the winter stove.",
+"{name}, {job} in {district}, mends coal scuttles, buckets and watering cans with rivets, patience and solder. Work is collected from the stairwell door, returned shining, and priced fairly enough to keep neighbours speaking.",
+"{name}, {job} in {district}, lends six sturdy chairs for weddings, naming celebrations and choir suppers. Chairs are delivered clean, collected promptly, and returned with soup as thanks.",
+"{name}, {job} in {district}, types letters, applications and careful explanations in a clear hand. Customers dictate after work, proofs are read aloud with care, and official forms receive stamps in the correct corners.",
+"{name}, {job} in {district}, exchanges a childrens winter coat for one in better condition or sells it for crowns. The coat is warm, mended at both pockets, and modelled gravely by a neighbour child.",
+"{name}, {job} in {district}, lends spades, rakes and a sturdy wheelbarrow for collective garden days. Tools are returned washed, handles are sanded, and borrowers receive advice about soil learned through long experience.",
+"{name}, {job} in {district}, copies choir parts by hand for singers in {district} and neighbouring streets within the city. Music is ruled neatly, words are placed carefully, and rehearsals begin without the usual search for lost pages.",
+"Found in {district} market: one glove, reported by {name}, {job}, who keeps lost property behind the counter. The owner may describe the lining, the missing button and the hole worn kindly by a thumb.",
+"{name}, {job} in {district}, repairs watches, station clocks and bedroom alarms that strike at theatrical hours. Customers receive a written promise, a polished case, and instructions for winding without enthusiasm.",
+"{name}, {job} in {district}, alters coats, dresses and workers jackets while customers wait with chalk marks. Seams are turned honestly, hems are levelled, and pockets emerge larger than the authorities intended.",
+"{name}, {job} in {district}, exchanges dance records and borrowed gramophone needles at the kitchen door. Selections are played softly for approval, sleeves are wiped with a cuff, and arguments about tempo remain friendly.",
+"{name}, {job} in {district}, stacks firewood in cellars, splits logs for stoves and carries coal upstairs without theatre. Payment is in crowns or soup, and the stairs are left cleaner than they were found.",
+"{name}, {job} in {district}, translates letters and official forms in Hungarian, Czech, Slovak and Polish. Clients bring tea, difficult sentences and family news, and depart with pages clear enough for any office in Železnov.",
+"{name}, {job} in {district}, sells a sturdy pram in good order, with clean bedding and wheels that turn without complaint. Purchasers may test it around the yard while the seller watches with professional pride.",
+"{name}, {job} in {district}, hires out curtains for visiting relatives, important meetings and model evenings at home. Curtains are pressed, rings are counted, and borrowers promise to return them before inspection season begins.",
+"{name}, {job} in {district}, lends a tall ladder for lamps, windows and banners beyond prudent reach. The ladder is delivered by two neighbours, steadied by a third, and collected before anyone thinks of heroics.",
+"{name}, {job} in {district}, seeks a reliable bicycle bell, a warm scarf and the person who borrowed a blue toolbox in spring. Information is rewarded with tea, cake crumbs and grateful lack of questions."
+],
+"human": [
+"{name}, {job} in {district}, spends evenings teaching children the old pit songs after the choir rehearsal. Young voices rise unevenly and bravely, grandparents correct the words from doorways, and the street outside joins the chorus without being asked.",
+"{name}, {job} in {district}, returned a lost parcel to a passenger three stops after the mistake was discovered. The parcel contained gloves, a letter and a plum cake surviving intact. The tram applauded quietly and the conductor accepted cake crumbs as thanks.",
+"{name}, {job} in {district}, arranges cabbages in the Old Town Market with the seriousness of a chess player. Customers admire the green geometry, buy more than planned, and leave convinced that order can be stacked in rows.",
+"{name}, {job} in {district}, polished the boots of Fields Athletic players before their match, refusing payment in goals. Laces were tied for nervous youngsters, mud was removed from studs, and every runner departed believing the leather itself had voted.",
+"{name}, {job} in {district}, mends torn library books with glue, linen and a ruler kept like a badge. Borrowers return volumes cleaner than expected, children apologise to pages, and repaired spines stand straighter at inspection.",
+"{name}, {job} in {district}, organised neighbours to paint a stairwell in cheerful colours before winter entered. Buckets were shared, songs were attempted, and the banister emerged respectable enough for wedding photographs.",
+"{name}, {job} in {district}, helped pupils plant flowers along a school wall in improving weather. Each child guarded a trowel, a watering can and a strong opinion about tulips, while teachers recorded the ceremony with chalk dust on their sleeves.",
+"{name}, {job} in {district}, cleaned a station waiting room so thoroughly that travellers began reading notices aloud. Timetables gleamed under glass, benches lost their winter dust, and the morning train seemed to arrive in a better temper.",
+"{name}, {job} in {district}, leaves crusts for sparrows outside the bakery before the first queue forms. Birds arrive with confidence, customers step around the feast politely, and the window display gains an audience it did not purchase.",
+"{name}, {job} in {district}, sews loose buttons on miners' choir uniforms before every concert at the House of Culture. Singers submit to inspection, pockets are emptied of tickets, and the choir marches out looking united from collar to boot.",
+"{name}, {job} in {district}, visits elderly neighbours with soup, newspapers and instructions for resting properly. The visits are brief, warm and impossible to refuse, while curtains are straightened as a by product of kindness.",
+"{name}, {job} in {district}, greets customers in Hungarian, Czech, Slovak and Polish at a market stall in {district}. Shoppers answer in whichever language arrives first, prices are repeated happily, and bargaining becomes a small festival of tongues.",
+"{name}, {job} in {district}, teaches a young apprentice to judge hot metal by colour, sound and patience. The lesson moves from furnace to bench, where mistakes are corrected with humour and every tool is returned to its shadow.",
+"{name}, {job} in {district}, reads the morning paper aloud to workmates during the lunch break in {district}. Headlines are approved, slogans are repeated upward, and even the weather receives applause for cooperating with the plan.",
+"{name}, {job} in {district}, carries parcels for passengers boarding crowded trams in the morning rush. Arms are loaded, tickets are found in pockets, and courtesy travels standing up while seats remain a rumour.",
+"{name}, {job} in {district}, transformed a coal yard corner into a garden of beans, marigolds and suspicious cabbages. Workers inspect the leaves at shift change, water is rationed by rota, and lunch gains a view.",
+"{name}, {job} in {district}, carries crates through Old Town Market before dawn so stalls open in perfect rows. Wheels squeak bravely, porters exchange greetings in four languages, and vegetables arrive facing the correct direction.",
+"{name}, {job} in {district}, lights lamps along a dark street before the evening trams begin their return journeys. Glass is polished, flames are coaxed upright, and pedestrians walk with the confidence of citizens in a well lit plan.",
+"{name}, {job} in {district}, ties children bootlaces beside the football pitch while coaches blow whistles at the sky. Laces are doubled heroically, socks are pulled level, and small athletes enter the mud dressed for victory.",
+"{name}, {job} in {district}, welcomed a delegation of school pupils to the House of Culture with songs in four languages. Children inspected portraits, borrowed programmes to read upside down, and departed convinced that culture has excellent stairs."
+],
+"letters_morning": [
+"Dear Editor, the early tram from {district} leaves before workers reach the stop, yet the timetable is praised as punctual. Can a car wait for boots still tying themselves in stairwells? Yours, {name}, {job} in {district}. Editor replies: The timetable has been thanked for its intentions and reminded that passengers also possess legs.",
+"Dear Editor, shop windows in {district} shine beautifully while shelves behind them practise invisibility. Is display a form of abundance recognised by the plan? Yours, {name}, {job} in {district}. Editor replies: Windows have been commended for morale. Deliveries are expected to imitate them closely.",
+"Dear Editor, the House of Culture lecture hall in {district} was colder than the corridor where coats remained on. Should audiences bring geology as well as notebooks? Yours, {name}, {job} in {district}. Editor replies: Warmth has been requested by letter. Citizens are advised to applaud between lectures.",
+"Dear Editor, coal for our stove in {district} was promised with the confidence of weather in July. Winter, less confident, arrived first. Yours, {name}, {job} in {district}. Editor replies: Coal deliveries are being counted with renewed enthusiasm. Stoves are praised for patience.",
+"Dear Editor, pupils in {district} share school books so closely that reading resembles a team sport. Will new copies arrive before the team is promoted? Yours, {name}, {job} in {district}. Editor replies: Textbooks are on their way in organised abundance. Sharing is nevertheless excellent training.",
+"Dear Editor, market prices in {district} change between the cabbage and the till as if moved by invisible hands. Whose hands are they, and may they slow down? Yours, {name}, {job} in {district}. Editor replies: Scales have been instructed to agree with chalk. Customers are thanked for curiosity.",
+"Dear Editor, rain enters our flat in {district} through a roof celebrated for recent repairs. Should tenants keep buckets as part of the inventory? Yours, {name}, {job} in {district}. Editor replies: Buckets may remain for the moment. Roofers have received the city gratitude in advance.",
+"Dear Editor, tickets for Kino Pokrok in {district} vanish before the queue reaches the poster. Is the film popular, or are the tickets shy? Yours, {name}, {job} in {district}. Editor replies: The film is deservedly beloved. Additional showings are being considered with great firmness.",
+"Dear Editor, the morning paper in {district} arrives after the workshop whistle and before the apology. Can news travel faster than its own presses? Yours, {name}, {job} in {district}. Editor replies: Presses have been encouraged. Readers who finished work early are officially ahead of events.",
+"Dear Editor, the miners' choir rehearses in {district} in a room where breath becomes visible before the altos. Is this atmosphere or heating? Yours, {name}, {job} in {district}. Editor replies: Atmosphere is valued by the House of Culture. Coal for the hall is being transferred with song.",
+"Dear Editor, football boots in {district} are requested by players whose feet continue growing out of loyalty. Can the sports committee supply leather before enthusiasm outruns it? Yours, {name}, {job} in {district}. Editor replies: Boots are coming through proper channels. Barefoot training builds character and passing skills.",
+"Dear Editor, street lamps in {district} perform intervals so irregular that pedestrians compose their own darkness. Will lighting join the plan this winter? Yours, {name}, {job} in {district}. Editor replies: Lamps have been addressed firmly. Moonlight remains available as a temporary socialist resource.",
+"Dear Editor, bread in {district} is praised in the paper and sliced thinly at home. Are loaves following the plan or merely the same loaf divided? Yours, {name}, {job} in {district}. Editor replies: Bakeries report excellent weight. Families are thanked for stretching every crumb with imagination.",
+"Dear Editor, library chairs in {district} are occupied by readers standing behind them with books. Should the library buy chairs or sell standing places? Yours, {name}, {job} in {district}. Editor replies: Chairs are expected after energetic applause at the House of Culture. Standing builds scholars.",
+"Dear Editor, the savings office in {district} processes crowns at the pace of a thoughtful glacier. Must thrift wait so long to become patriotic? Yours, {name}, {job} in {district}. Editor replies: Savers are commended for patience. The glacier has been informed that spring is planned."
+],
+"letters_leaflet": [
+"Not printed: Dear friends, the shop in {district} promised delivery before the holiday and offered a date after it instead. We rationed sugar in conversation and potatoes at breakfast. The window remained splendid throughout. {name}, {job} in {district}.",
+"Not printed: Dear friends, the clinic in {district} is kind, exact and empty of the medicine prescribed for my neighbour. Kindness is not a dose, however carefully measured. We copied the notice so others would know the shelf. {name}, {job} in {district}.",
+"Not printed: Dear friends, rain has its own entrance in our flat in {district}, although the rent book insists the roof is finished. Buckets now hold seniority over furniture. We report the arrangement without flooding the editor. {name}, {job} in {district}.",
+"Not printed: Dear friends, the tram timetable in {district} describes a city where workers sleep beside the stop and rise already seated. Our feet, less theoretical, miss the printed car daily. {name}, {job} in {district}.",
+"Not printed: Dear friends, coal arrived in {district} after the stove had learned to speak only coldly. The sack was light, the bill was prompt and the explanation travelled by parcels van. {name}, {job} in {district}.",
+"Not printed: Dear friends, school books in {district} are shared among pupils like one loaf at a long table. Reading proceeds by shoulder and sideways glance. Education is communal here, whether planned or merely endured. {name}, {job} in {district}.",
+"Not printed: Dear friends, the House of Culture in {district} advertised warmth and delivered lectures in overcoats. Culture survived bravely. The ushers collected more coughs than tickets at the door. {name}, {job} in {district}.",
+"Not printed: Dear friends, Kino Pokrok tickets in {district} were sold before the queue understood the film had begun. We heard music through the wall and applauded a door. Progress remains popular and inaccessible. {name}, {job} in {district}.",
+"Not printed: Dear friends, scales in the market in {district} disagree with chalk by exactly the weight of hunger. Shoppers learn arithmetic quickly here and leave poorer in potatoes. {name}, {job} in {district}.",
+"Not printed: Dear friends, the morning paper in {district} reached the workshops after the events it called morning. Yesterday arrived punctually, however, and was read with interest. {name}, {job} in {district}.",
+"Not printed: Dear friends, savings in {district} rise on notices and fall at the shop counter. Crowns are deposited faithfully and spent suspiciously. Thrift deserves a better exchange rate with bread. {name}, {job} in {district}.",
+"Not printed: Dear friends, work boots in {district} split before the wages can agree to replace them. We bind leather with wire and optimism, in that order. Feet have entered negotiations. {name}, {job} in {district}.",
+"Not printed: Dear friends, street lamps in {district} shine mainly over streets already visible by shop windows. Our corner keeps its darkness democratically. Pedestrians memorise puddles by touch. {name}, {job} in {district}.",
+"Not printed: Dear friends, the miners' choir in {district} rehearses without heat while the programme promises a warm evening of song. Voices hold together. Fingers, less disciplined, seek pockets between verses. {name}, {job} in {district}.",
+"Not printed: Dear friends, the football pitch in {district} preserves last week rain with professional loyalty. Players now perform aquatic football without welcome or towels. Sport remains healthy if pneumonia is considered exercise. {name}, {job} in {district}."
+],
+"overheard": [
+"In {district}, {name}, {job}, says at the bakery queue: \"The loaves are praised in the paper and rationed at the table. I admire the honesty of the slicing.\" Nobody answers. The slicer continues with great experience.",
+"Beside a tram stop in {district}, {name}, {job}, tells the driver: \"Your timetable arrives here before the tram does. I have begun greeting it personally.\" The driver nods toward the empty rails with respectful gloom.",
+"At the savings office in {district}, {name}, {job}, asks the clerk: \"My crowns are patriotic and growing. Why does bread grow faster on the way home?\" The clerk stamps the book and studies the ceiling.",
+"In {district}, {name}, {job}, says to a stallholder at market: \"Your scales have reached agreement with arithmetic at last.\" The stallholder looks at the chalk, the potatoes and the queue, then removes both hands from view.",
+"Outside Kino Pokrok in {district}, {name}, {job}, tells a friend: \"The film was wonderful, according to everybody leaving before us.\" The friend holds tickets for a showing already in progress behind the foyer wall.",
+"At the clinic door in {district}, {name}, {job}, explains to a neighbour: \"The medicine is on order, the fear is immediate, and the shelf is very well informed.\" A handwritten notice receives more attention than either speaker.",
+"In a coal queue in {district}, {name}, {job}, says: \"The sack is smaller, the bill is punctual and the stove has become a theorist.\" The queue laughs without heating anybody. The office window opens an inch.",
+"Beside the House of Culture in {district}, {name}, {job}, tells a singer: \"Your programme promises warmth. My coat has brought its own lecture on the subject.\" The singer hums nearer to the radiator.",
+"At a school gate in {district}, {name}, {job}, asks another parent: \"Has your child finished sharing the single book, or is sharing now a subject?\" A bell answers both questions with official timing.",
+"In the library queue in {district}, {name}, {job}, says: \"I borrowed a chair by sitting in it quickly.\" The librarian looks up from stamps, recognises the strategy, and offers a standing place with ceremony.",
+"Outside the savings counter in {district}, {name}, {job}, tells a neighbour: \"Thrift is growing in the notice and shrinking in my pocket. The difference must be patriotic.\" The neighbour protects his crowns with both hands.",
+"At the football ground in {district}, {name}, {job}, says to the turnstile keeper: \"The pitch holds rain like a loyal supporter.\" The keeper kicks a puddle into agreement and sells no tickets to ducks.",
+"Near Rail Yard and Customs in {district}, {name}, {job}, tells a porter: \"My parcel waits for a stamp seeking warmer paperwork.\" The porter points to a queue of parcels wearing labels like exhausted medals.",
+"In a housing stairwell in {district}, {name}, {job}, tells a neighbour: \"The roof repair has been completed in the report.\" Water drips into a bucket held in exactly the place where completion was announced.",
+"At the press room door in {district}, {name}, {job}, says to an editor: \"Yesterday paper arrived in perfect time to be history.\" The editor nods proudly, uncertain whether this counts as punctuality or prophecy."
+],
+"sport": [
+"{name}, {job} in {district}, presents Steelworks Rovers against Coal Basin United as a model of friendly rivalry. Both teams ran honestly through heavy ground, the crowd approved every tackle, and handshakes at the whistle left bruises undefeated.",
+"{name}, {job} in {district}, reports Fields Athletic visiting University Owls on a bright afternoon in the University and Press Quarter. Students passed cleverly, teachers shouted impartially, and the Owls celebrated a victory learned entirely from books.",
+"{name}, {job} in {district}, announces Rail Yard Sparks meeting Old Town Wanderers beside the sidings. Signal workers repaired a broken bootlace, porters rang an imaginary final whistle, and the Wanderers left with grass on every honest shirt.",
+"{name}, {job} in {district}, describes Coal Basin United training before the miners' choir sang them toward the pithead. Players practised headers under supervision, boots were inspected by lamplight, and fitness improved in voices if not yet in legs.",
+"{name}, {job} in {district}, writes that Steelworks Rovers reserves defeated a combined market side in {district}. Stallholders defended splendidly between cabbage deliveries, a borrowed goalkeeper saved applause, and the scorers were congratulated in four languages.",
+"{name}, {job} in {district}, notes University Owls preparing for Old Town Wanderers with chalk diagrams and borrowed whistles. The Owls studied angles, the Wanderers studied puddles, and both learned that theory becomes muddy quickly in Železnov.",
+"{name}, {job} in {district}, reports Rail Yard Sparks defeating Fields Athletic after a delayed tram delivered boots late. The latecomers apologised by scoring, farmers applauded from the fence, and punctuality was promised for the return fixture.",
+"{name}, {job} in {district}, announces a friendly between Steelworks Rovers and Rail Yard Sparks in {district}. Furnace workers will arrive from shift, railwaymen from signals, and every spectator is assured that rivalry stops politely at the gate.",
+"{name}, {job} in {district}, records Old Town Wanderers losing narrowly to University Owls under excellent intentions. Market customers arrived with baskets, students explained every decision, and the referee accepted applause as additional evidence of fairness.",
+"{name}, {job} in {district}, invites Coal Basin United and Fields Athletic to a charity match in {district}. Gate collections will buy choir music and sports boots, miners will sing at half time, and farmers promise better weather through song."
+],
+"weather": {
+"spring": [
+"{name}, {job} in {district}, forecasts spring rain arriving before noon, followed by wind in the Collective Fields. Trams may run through shiny streets, coats should remain buttoned, and market awnings will test their ropes.",
+"Spring sunshine is promised for {district} by {name}, {job}, with mud softening near Old Town Market. Walkers should carry umbrellas without optimism, and gardeners in the Collective Fields will inspect every hopeful puddle.",
+"{name}, {job} in {district}, expects a cold spring evening with clear skies over the Steelworks. Smoke will rise straight, lamps will gleam early, and citizens may enjoy weather visible from office windows.",
+"Rain from the west will cross {district} this afternoon, according to {name}, {job}. Market traders should weigh awnings as well as cabbages, and tram passengers should applaud themselves for arriving dry.",
+"{name}, {job} in {district}, predicts mild spring air moving through Rail Yard and Customs. Coats will open officially, schoolchildren will lose scarves ceremonially, and grain carts will move without winter complaint.",
+"A bright frost is expected in {district} at dawn, says {name}, {job}, before sunshine reaches the Coal Basin yards. Puddles will shine briefly, and workers should scrape mud from boots rather than hope.",
+"{name}, {job} in {district}, warns of spring showers crossing the University and Press Quarter in waves. Books should travel under coats, lecture halls will fill early, and umbrellas will conduct their own negotiations.",
+"Wind will follow rain in {district}, reports {name}, {job}, rattling signs at Old Town Market. Stallholders should tie paper prices firmly, and pedestrians will lean into the weather with official determination.",
+"{name}, {job} in {district}, forecasts a warm afternoon for the Collective Fields with clouds gathering politely. Farmers may work between showers, and the evening tram home will carry the smell of wet earth.",
+"Spring will end unsettled in {district}, according to {name}, {job}, with sun and rain taking turns at the market. Citizens should dress for both opinions and congratulate the sky on its independence."
+],
+"summer": [
+"{name}, {job} in {district}, promises summer heat over the Steelworks and bright glare in Old Town Market. Shade will be occupied early, water glasses will travel carefully, and trams will feel like warm rooms on rails.",
+"Thunder is forecast for {district} by {name}, {job}, arriving after a heavy afternoon in the Coal Basin. Windows should be closed with ceremony, paper notices tied down, and outdoor choir rehearsals moved indoors.",
+"{name}, {job} in {district}, expects a clear summer morning across the Collective Fields. Harvest teams should begin before the heat remembers its duties, and market shade will become valuable property.",
+"A sticky evening is predicted in {district} by {name}, {job}, especially around Rail Yard and Customs. Citizens will fan themselves with programmes and newspapers.",
+"{name}, {job} in {district}, forecasts sunshine and dust in the University and Press Quarter. Lecture windows will open, ink will warm in bottles, and students will praise shade as an academic subject.",
+"Summer rain will cross {district} tonight, says {name}, {job}, cooling pavements in Old Town Market. Traders should cover cloth first and cabbages second, an order learned from experience and weather.",
+"{name}, {job} in {district}, warns of heat lying over the Steelworks until late evening. Furnace teams should drink water between shifts, and shadows will shorten their working day without permission.",
+"A mild summer day is promised for {district} by {name}, {job}, with light wind through the Coal Basin. Washing will dry bravely on lines, and miners returning home will smell of soap and sunshine.",
+"{name}, {job} in {district}, expects flying dust in {district} during a dry summer afternoon. Shop doors should remain half closed, market lettuces will wear weather on their leaves, and trams will ring through haze.",
+"Summer will finish hot in {district}, according to {name}, {job}, before harvest carts fill the roads. Citizens should carry water, hats and patience, and football spectators will seek shade behind the goal."
+],
+"autumn": [
+"{name}, {job} in {district}, forecasts autumn rain over the Collective Fields and wet leaves in Old Town Market. Harvest carts should move before roads soften, and coats will return to daily company.",
+"Mist is expected in {district} at dawn, says {name}, {job}, lying over Rail Yard and Customs. Signal lamps will shine through it bravely, and early trams will announce themselves by bell.",
+"{name}, {job} in {district}, warns of cold wind crossing the Steelworks this afternoon. Banners should be tied firmly, yard notices secured, and workers advised that scarves are equipment.",
+"Autumn sunshine is promised for {district} by {name}, {job}, with dry hours in the University and Press Quarter. Books should be carried without umbrellas for once, and lecture windows opened in celebration.",
+"{name}, {job} in {district}, expects showers in the Coal Basin before evening. Pithead roads will shine, washing will retreat indoors, and the miners' choir will sing louder through closed windows.",
+"A hard frost is forecast for {district} by {name}, {job}, touching cabbages in the Collective Fields. Farmers should cover seedlings, market porters should move quickly, and puddles will rehearse winter.",
+"{name}, {job} in {district}, predicts falling leaves and rising winds in Old Town Market. Traders will chase paper prices across the square, and brooms will enjoy temporary importance.",
+"Rain will settle over {district} tonight, according to {name}, {job}, after a grey afternoon at the Steelworks. Chimneys will steam politely, lamps will double in puddles, and supper will taste warmer indoors.",
+"{name}, {job} in {district}, forecasts a clear autumn morning in the University and Press Quarter. Frost will silver roofs, students will hurry with scarves, and the first tram will look freshly washed.",
+"Autumn will turn colder in {district}, says {name}, {job}, with wind searching the Collective Fields boundary. Harvest workers should button coats, secure sheaves and congratulate any remaining sunshine."
+],
+"winter": [
+"{name}, {job} in {district}, forecasts snow over the Coal Basin before dawn. Pithead roads should be cleared early, boots should be warmed indoors, and the miners' choir will travel by the first reliable tram.",
+"Hard frost is promised for {district} by {name}, {job}, with clear skies over the Steelworks. Breath will show at bus stops, lamps will burn longer, and market scales will be handled with mittened respect.",
+"{name}, {job} in {district}, warns of icy pavements in Old Town Market after overnight melting. Shoppers should walk like inspectors, traders should salt entrances, and cabbages will judge every careful step.",
+"Snow will fall in {district} this afternoon, according to {name}, {job}, softening Rail Yard and Customs. Points and paths should be cleared by teams, and signal lamps will wear white caps.",
+"{name}, {job} in {district}, expects bitter wind through the Collective Fields at harvest store. Sacks should be tied, and workers should keep ears covered and conclusions warm.",
+"A bright winter morning is forecast for {district} by {name}, {job}, with sunshine on frost in the University and Press Quarter. Students will hurry between lectures, and windows will sparkle without comment.",
+"{name}, {job} in {district}, predicts thaw and dripping roofs in the Coal Basin by noon. Buckets may resume their indoor careers, yard paths will shine treacherously, and boots will tell the truth.",
+"Heavy snow is expected in {district}, says {name}, {job}, arriving before the evening trams. Passengers should allow extra walking, conductors should practise patience aloud, and balconies will collect weather.",
+"{name}, {job} in {district}, forecasts clear cold over Old Town Market at dawn. Breath will rise from queues, stall cloth will stiffen bravely, and soup at home will acquire strategic importance.",
+"Winter will loosen its grip in {district}, according to {name}, {job}, with sun reaching the Steelworks yards. Ice will retreat from pavements, trams will sound less apologetic, and citizens will button coats with hope."
+]
+}
+}

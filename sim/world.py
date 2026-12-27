@@ -9,6 +9,7 @@ import events
 import league
 import names
 import politics
+import story
 from util import EXTRA, fictional_date, pick
 
 
@@ -21,6 +22,9 @@ def make_cast(cfg):
 
 def migrate(state, cfg):
     """Give an older saved city the newer parts, so it can keep living."""
+    if len(state.get("demo", {}).get("m", [])) != demography.AGES:
+        demography.rebuild(state)
+    story.ensure(state)
     state.setdefault("league", league.new_league(cfg))
     state.setdefault("cast", make_cast(cfg))
     for key, value in (("records", {}), ("wx_month", {}), ("rate_hist", {}), ("brain_hist", {}),
@@ -110,6 +114,7 @@ def tick(state, cfg):
     if date.weekday() == 5:  # Saturday: match day
         league.play(state, cfg, rng, lambda kind, imp, **p: events.add(state, kind, imp, **p))
     culture.refresh(state, rng, day)
+    story.step(state, cfg, rng, date)
     for spec in cfg["resources"].values():
         cur = spec["currency"]
         hist = state["rate_hist"].setdefault(cur, [])
